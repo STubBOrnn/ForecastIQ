@@ -1,0 +1,41 @@
+sector,ds,yhat,yhat_lower,yhat_upper,y
+Mining and Quarrying,2026-07-01,107.08,105.22,109.03,107.9
+Mining and Quarrying,2026-08-01,103.68,101.76,105.54,104.9
+Mining and Quarrying,2026-09-01,103.11,101.26,104.85,104.2
+Mining and Quarrying,2026-10-01,106.44,104.55,108.37,107.0
+Manufacturing,2026-07-01,93.81,91.94,95.75,94.9
+Manufacturing,2026-08-01,90.83,88.9,92.7,92.2
+Manufacturing,2026-09-01,93.78,91.95,95.54,91.1
+Manufacturing,2026-10-01,92.54,90.67,94.46,92.3
+Electricity and Gas Supply,2026-07-01,93.16,90.13,96.32,95.5
+Electricity and Gas Supply,2026-08-01,91.95,88.82,94.98,97.8
+Electricity and Gas Supply,2026-09-01,90.42,87.44,93.28,100.0
+Electricity and Gas Supply,2026-10-01,89.19,86.14,92.29,93.0
+"Water Supply, Sewerage and Waste Management",2026-07-01,107.61,106.1,109.18,107.9
+"Water Supply, Sewerage and Waste Management",2026-08-01,105.9,104.34,107.41,108.4
+"Water Supply, Sewerage and Waste Management",2026-09-01,106.66,105.18,108.08,106.0
+"Water Supply, Sewerage and Waste Management",2026-10-01,106.37,104.85,107.91,104.5
+Primary Goods,2026-07-01,88.52,87.62,89.47,89.0
+Primary Goods,2026-08-01,86.63,85.69,87.53,87.1
+Primary Goods,2026-09-01,85.32,84.42,86.17,87.0
+Primary Goods,2026-10-01,87.06,86.14,87.99,85.8
+Capital Goods,2026-07-01,101.69,99.03,104.46,105.4
+Capital Goods,2026-08-01,101.32,98.57,103.99,101.3
+Capital Goods,2026-09-01,102.11,99.5,104.64,101.1
+Capital Goods,2026-10-01,100.37,97.68,103.09,97.1
+Intermediate Goods,2026-07-01,122.9,120.28,125.63,123.5
+Intermediate Goods,2026-08-01,120.58,117.87,123.21,114.9
+Intermediate Goods,2026-09-01,120.19,117.62,122.68,118.1
+Intermediate Goods,2026-10-01,121.61,118.96,124.29,117.0
+Infrastructure and Construction Goods,2026-07-01,111.82,109.43,114.3,114.8
+Infrastructure and Construction Goods,2026-08-01,112.48,110.02,114.87,112.3
+Infrastructure and Construction Goods,2026-09-01,112.87,110.52,115.13,110.9
+Infrastructure and Construction Goods,2026-10-01,111.56,109.15,113.99,116.7
+Consumer Durables,2026-07-01,96.72,94.24,99.31,100.0
+Consumer Durables,2026-08-01,92.7,90.14,95.18,94.8
+Consumer Durables,2026-09-01,92.21,89.78,94.55,91.7
+Consumer Durables,2026-10-01,94.34,91.85,96.89,93.1
+Consumer Non-Durables,2026-07-01,97.14,95.32,99.06,100.9
+Consumer Non-Durables,2026-08-01,97.56,95.67,99.38,104.7
+Consumer Non-Durables,2026-09-01,95.31,93.5,97.02,102.3
+Consumer Non-Durables,2026-10-01,91.94,90.08,93.83,97.9

@@ -1,0 +1,431 @@
+date,sector,value,was_imputed
+2023-04-01,Capital Goods,108.6,False
+2023-05-01,Capital Goods,105.8,False
+2023-06-01,Capital Goods,104.6,False
+2023-07-01,Capital Goods,98.2,False
+2023-08-01,Capital Goods,96.8,False
+2023-09-01,Capital Goods,103.7,False
+2023-10-01,Capital Goods,97.2,False
+2023-11-01,Capital Goods,99.7,False
+2023-12-01,Capital Goods,108.9,False
+2024-01-01,Capital Goods,114.0,False
+2024-02-01,Capital Goods,107.4,False
+2024-03-01,Capital Goods,109.9,False
+2024-04-01,Capital Goods,110.7,False
+2024-05-01,Capital Goods,111.6,False
+2024-06-01,Capital Goods,103.0,False
+2024-07-01,Capital Goods,101.7,False
+2024-08-01,Capital Goods,101.8,False
+2024-09-01,Capital Goods,100.4,False
+2024-10-01,Capital Goods,99.4,False
+2024-11-01,Capital Goods,102.1,False
+2024-12-01,Capital Goods,102.3,False
+2025-01-01,Capital Goods,107.6,False
+2025-02-01,Capital Goods,109.7,False
+2025-03-01,Capital Goods,111.5,False
+2025-04-01,Capital Goods,109.1,False
+2025-05-01,Capital Goods,109.2,False
+2025-06-01,Capital Goods,107.5,False
+2025-07-01,Capital Goods,102.9,False
+2025-08-01,Capital Goods,101.2,False
+2025-09-01,Capital Goods,99.9,False
+2025-10-01,Capital Goods,100.5,False
+2025-11-01,Capital Goods,101.1,False
+2025-12-01,Capital Goods,106.2,False
+2026-01-01,Capital Goods,108.2,False
+2026-02-01,Capital Goods,115.0,False
+2026-03-01,Capital Goods,114.7,False
+2026-04-01,Capital Goods,111.4,False
+2026-05-01,Capital Goods,106.9,False
+2026-06-01,Capital Goods,103.3,False
+2026-07-01,Capital Goods,105.4,False
+2026-08-01,Capital Goods,101.3,False
+2026-09-01,Capital Goods,101.1,False
+2026-10-01,Capital Goods,97.1,False
+2023-04-01,Consumer Durables,107.7,False
+2023-05-01,Consumer Durables,108.2,False
+2023-06-01,Consumer Durables,98.4,False
+2023-07-01,Consumer Durables,96.1,False
+2023-08-01,Consumer Durables,93.0,False
+2023-09-01,Consumer Durables,93.9,False
+2023-10-01,Consumer Durables,97.6,False
+2023-11-01,Consumer Durables,99.9,False
+2023-12-01,Consumer Durables,102.4,False
+2024-01-01,Consumer Durables,101.5,False
+2024-02-01,Consumer Durables,101.6,False
+2024-03-01,Consumer Durables,107.8,False
+2024-04-01,Consumer Durables,105.7,False
+2024-05-01,Consumer Durables,105.6,False
+2024-06-01,Consumer Durables,103.0,False
+2024-07-01,Consumer Durables,98.6,False
+2024-08-01,Consumer Durables,97.7,False
+2024-09-01,Consumer Durables,95.6,False
+2024-10-01,Consumer Durables,97.1,False
+2024-11-01,Consumer Durables,96.4,False
+2024-12-01,Consumer Durables,100.6,False
+2025-01-01,Consumer Durables,104.5,False
+2025-02-01,Consumer Durables,108.1,False
+2025-03-01,Consumer Durables,106.1,False
+2025-04-01,Consumer Durables,107.3,False
+2025-05-01,Consumer Durables,103.2,False
+2025-06-01,Consumer Durables,100.4,False
+2025-07-01,Consumer Durables,99.5,False
+2025-08-01,Consumer Durables,90.7,False
+2025-09-01,Consumer Durables,91.4,False
+2025-10-01,Consumer Durables,91.7,False
+2025-11-01,Consumer Durables,91.9,False
+2025-12-01,Consumer Durables,98.8,False
+2026-01-01,Consumer Durables,105.1,False
+2026-02-01,Consumer Durables,104.8,False
+2026-03-01,Consumer Durables,106.7,False
+2026-04-01,Consumer Durables,107.9,False
+2026-05-01,Consumer Durables,106.2,False
+2026-06-01,Consumer Durables,99.8,False
+2026-07-01,Consumer Durables,100.0,False
+2026-08-01,Consumer Durables,94.8,False
+2026-09-01,Consumer Durables,91.7,False
+2026-10-01,Consumer Durables,93.1,False
+2023-04-01,Consumer Non-Durables,111.2,False
+2023-05-01,Consumer Non-Durables,102.4,False
+2023-06-01,Consumer Non-Durables,104.7,False
+2023-07-01,Consumer Non-Durables,99.3,False
+2023-08-01,Consumer Non-Durables,101.5,False
+2023-09-01,Consumer Non-Durables,99.5,False
+2023-10-01,Consumer Non-Durables,96.0,False
+2023-11-01,Consumer Non-Durables,104.0,False
+2023-12-01,Consumer Non-Durables,102.3,False
+2024-01-01,Consumer Non-Durables,104.4,False
+2024-02-01,Consumer Non-Durables,104.5,False
+2024-03-01,Consumer Non-Durables,106.0,False
+2024-04-01,Consumer Non-Durables,108.1,False
+2024-05-01,Consumer Non-Durables,105.2,False
+2024-06-01,Consumer Non-Durables,104.5,False
+2024-07-01,Consumer Non-Durables,102.6,False
+2024-08-01,Consumer Non-Durables,103.4,False
+2024-09-01,Consumer Non-Durables,99.0,False
+2024-10-01,Consumer Non-Durables,96.8,False
+2024-11-01,Consumer Non-Durables,104.2,False
+2024-12-01,Consumer Non-Durables,102.9,False
+2025-01-01,Consumer Non-Durables,108.2,False
+2025-02-01,Consumer Non-Durables,107.9,False
+2025-03-01,Consumer Non-Durables,107.2,False
+2025-04-01,Consumer Non-Durables,107.8,False
+2025-05-01,Consumer Non-Durables,110.2,False
+2025-06-01,Consumer Non-Durables,108.5,False
+2025-07-01,Consumer Non-Durables,101.8,False
+2025-08-01,Consumer Non-Durables,100.6,False
+2025-09-01,Consumer Non-Durables,102.2,False
+2025-10-01,Consumer Non-Durables,98.2,False
+2025-11-01,Consumer Non-Durables,102.4,False
+2025-12-01,Consumer Non-Durables,103.5,False
+2026-01-01,Consumer Non-Durables,106.3,False
+2026-02-01,Consumer Non-Durables,105.0,False
+2026-03-01,Consumer Non-Durables,103.7,False
+2026-04-01,Consumer Non-Durables,102.0,False
+2026-05-01,Consumer Non-Durables,102.9,False
+2026-06-01,Consumer Non-Durables,102.5,False
+2026-07-01,Consumer Non-Durables,100.9,False
+2026-08-01,Consumer Non-Durables,104.7,False
+2026-09-01,Consumer Non-Durables,102.3,False
+2026-10-01,Consumer Non-Durables,97.9,False
+2023-04-01,Electricity and Gas Supply,101.4,False
+2023-05-01,Electricity and Gas Supply,96.5,False
+2023-06-01,Electricity and Gas Supply,96.5,False
+2023-07-01,Electricity and Gas Supply,99.9,False
+2023-08-01,Electricity and Gas Supply,94.0,False
+2023-09-01,Electricity and Gas Supply,96.7,False
+2023-10-01,Electricity and Gas Supply,92.1,False
+2023-11-01,Electricity and Gas Supply,95.2,False
+2023-12-01,Electricity and Gas Supply,94.3,False
+2024-01-01,Electricity and Gas Supply,97.5,False
+2024-02-01,Electricity and Gas Supply,101.8,False
+2024-03-01,Electricity and Gas Supply,94.7,False
+2024-04-01,Electricity and Gas Supply,100.5,False
+2024-05-01,Electricity and Gas Supply,98.8,False
+2024-06-01,Electricity and Gas Supply,94.9,False
+2024-07-01,Electricity and Gas Supply,90.9,False
+2024-08-01,Electricity and Gas Supply,94.2,False
+2024-09-01,Electricity and Gas Supply,92.0,False
+2024-10-01,Electricity and Gas Supply,94.5,False
+2024-11-01,Electricity and Gas Supply,94.8,False
+2024-12-01,Electricity and Gas Supply,100.8,False
+2025-01-01,Electricity and Gas Supply,96.7,False
+2025-02-01,Electricity and Gas Supply,95.4,False
+2025-03-01,Electricity and Gas Supply,99.2,False
+2025-04-01,Electricity and Gas Supply,98.9,False
+2025-05-01,Electricity and Gas Supply,101.1,False
+2025-06-01,Electricity and Gas Supply,98.0,False
+2025-07-01,Electricity and Gas Supply,95.1,False
+2025-08-01,Electricity and Gas Supply,97.2,False
+2025-09-01,Electricity and Gas Supply,89.1,False
+2025-10-01,Electricity and Gas Supply,90.9,False
+2025-11-01,Electricity and Gas Supply,91.1,False
+2025-12-01,Electricity and Gas Supply,94.0,False
+2026-01-01,Electricity and Gas Supply,92.4,False
+2026-02-01,Electricity and Gas Supply,99.2,False
+2026-03-01,Electricity and Gas Supply,97.0,False
+2026-04-01,Electricity and Gas Supply,92.9,False
+2026-05-01,Electricity and Gas Supply,93.1,False
+2026-06-01,Electricity and Gas Supply,95.5,False
+2026-07-01,Electricity and Gas Supply,95.5,False
+2026-08-01,Electricity and Gas Supply,97.8,False
+2026-09-01,Electricity and Gas Supply,100.0,False
+2026-10-01,Electricity and Gas Supply,93.0,False
+2023-04-01,Infrastructure and Construction Goods,108.7,False
+2023-05-01,Infrastructure and Construction Goods,108.9,False
+2023-06-01,Infrastructure and Construction Goods,102.3,False
+2023-07-01,Infrastructure and Construction Goods,100.2,False
+2023-08-01,Infrastructure and Construction Goods,100.3,False
+2023-09-01,Infrastructure and Construction Goods,101.8,False
+2023-10-01,Infrastructure and Construction Goods,101.7,False
+2023-11-01,Infrastructure and Construction Goods,97.3,False
+2023-12-01,Infrastructure and Construction Goods,108.0,False
+2024-01-01,Infrastructure and Construction Goods,111.4,False
+2024-02-01,Infrastructure and Construction Goods,115.3,False
+2024-03-01,Infrastructure and Construction Goods,119.7,False
+2024-04-01,Infrastructure and Construction Goods,109.6,False
+2024-05-01,Infrastructure and Construction Goods,110.9,False
+2024-06-01,Infrastructure and Construction Goods,110.5,False
+2024-07-01,Infrastructure and Construction Goods,101.5,False
+2024-08-01,Infrastructure and Construction Goods,106.8,False
+2024-09-01,Infrastructure and Construction Goods,103.3,False
+2024-10-01,Infrastructure and Construction Goods,105.8,False
+2024-11-01,Infrastructure and Construction Goods,105.2,False
+2024-12-01,Infrastructure and Construction Goods,112.8,False
+2025-01-01,Infrastructure and Construction Goods,117.5,False
+2025-02-01,Infrastructure and Construction Goods,118.4,False
+2025-03-01,Infrastructure and Construction Goods,119.7,False
+2025-04-01,Infrastructure and Construction Goods,119.1,False
+2025-05-01,Infrastructure and Construction Goods,113.7,False
+2025-06-01,Infrastructure and Construction Goods,112.1,False
+2025-07-01,Infrastructure and Construction Goods,108.7,False
+2025-08-01,Infrastructure and Construction Goods,107.6,False
+2025-09-01,Infrastructure and Construction Goods,108.4,False
+2025-10-01,Infrastructure and Construction Goods,104.5,False
+2025-11-01,Infrastructure and Construction Goods,109.9,False
+2025-12-01,Infrastructure and Construction Goods,118.0,False
+2026-01-01,Infrastructure and Construction Goods,116.4,False
+2026-02-01,Infrastructure and Construction Goods,119.2,False
+2026-03-01,Infrastructure and Construction Goods,123.1,False
+2026-04-01,Infrastructure and Construction Goods,124.1,False
+2026-05-01,Infrastructure and Construction Goods,119.5,False
+2026-06-01,Infrastructure and Construction Goods,119.4,False
+2026-07-01,Infrastructure and Construction Goods,114.8,False
+2026-08-01,Infrastructure and Construction Goods,112.3,False
+2026-09-01,Infrastructure and Construction Goods,110.9,False
+2026-10-01,Infrastructure and Construction Goods,116.7,False
+2023-04-01,Intermediate Goods,113.8,False
+2023-05-01,Intermediate Goods,110.6,False
+2023-06-01,Intermediate Goods,105.8,False
+2023-07-01,Intermediate Goods,102.4,False
+2023-08-01,Intermediate Goods,99.3,False
+2023-09-01,Intermediate Goods,99.7,False
+2023-10-01,Intermediate Goods,104.8,False
+2023-11-01,Intermediate Goods,98.2,False
+2023-12-01,Intermediate Goods,109.1,False
+2024-01-01,Intermediate Goods,115.1,False
+2024-02-01,Intermediate Goods,119.2,False
+2024-03-01,Intermediate Goods,119.2,False
+2024-04-01,Intermediate Goods,115.0,False
+2024-05-01,Intermediate Goods,117.6,False
+2024-06-01,Intermediate Goods,117.3,False
+2024-07-01,Intermediate Goods,105.0,False
+2024-08-01,Intermediate Goods,108.5,False
+2024-09-01,Intermediate Goods,104.8,False
+2024-10-01,Intermediate Goods,107.2,False
+2024-11-01,Intermediate Goods,108.4,False
+2024-12-01,Intermediate Goods,115.2,False
+2025-01-01,Intermediate Goods,124.3,False
+2025-02-01,Intermediate Goods,126.3,False
+2025-03-01,Intermediate Goods,130.9,False
+2025-04-01,Intermediate Goods,128.8,False
+2025-05-01,Intermediate Goods,124.2,False
+2025-06-01,Intermediate Goods,123.7,False
+2025-07-01,Intermediate Goods,116.4,False
+2025-08-01,Intermediate Goods,114.7,False
+2025-09-01,Intermediate Goods,111.2,False
+2025-10-01,Intermediate Goods,113.8,False
+2025-11-01,Intermediate Goods,115.6,False
+2025-12-01,Intermediate Goods,124.9,False
+2026-01-01,Intermediate Goods,124.3,False
+2026-02-01,Intermediate Goods,133.1,False
+2026-03-01,Intermediate Goods,132.3,False
+2026-04-01,Intermediate Goods,135.1,False
+2026-05-01,Intermediate Goods,131.3,False
+2026-06-01,Intermediate Goods,130.2,False
+2026-07-01,Intermediate Goods,123.5,False
+2026-08-01,Intermediate Goods,114.9,False
+2026-09-01,Intermediate Goods,118.1,False
+2026-10-01,Intermediate Goods,117.0,False
+2023-04-01,Manufacturing,97.6,False
+2023-05-01,Manufacturing,91.6,False
+2023-06-01,Manufacturing,93.4,False
+2023-07-01,Manufacturing,92.0,False
+2023-08-01,Manufacturing,90.8,False
+2023-09-01,Manufacturing,91.5,False
+2023-10-01,Manufacturing,96.2,False
+2023-11-01,Manufacturing,91.0,False
+2023-12-01,Manufacturing,96.7,False
+2024-01-01,Manufacturing,91.0,False
+2024-02-01,Manufacturing,95.2,False
+2024-03-01,Manufacturing,96.7,False
+2024-04-01,Manufacturing,97.5,False
+2024-05-01,Manufacturing,97.1,False
+2024-06-01,Manufacturing,96.2,False
+2024-07-01,Manufacturing,92.3,False
+2024-08-01,Manufacturing,91.3,False
+2024-09-01,Manufacturing,94.4,False
+2024-10-01,Manufacturing,92.0,False
+2024-11-01,Manufacturing,90.0,False
+2024-12-01,Manufacturing,91.4,False
+2025-01-01,Manufacturing,92.9,False
+2025-02-01,Manufacturing,97.3,False
+2025-03-01,Manufacturing,96.6,False
+2025-04-01,Manufacturing,97.8,False
+2025-05-01,Manufacturing,94.2,False
+2025-06-01,Manufacturing,94.6,False
+2025-07-01,Manufacturing,94.8,False
+2025-08-01,Manufacturing,91.7,False
+2025-09-01,Manufacturing,93.3,False
+2025-10-01,Manufacturing,90.8,False
+2025-11-01,Manufacturing,92.3,False
+2025-12-01,Manufacturing,93.3,False
+2026-01-01,Manufacturing,92.2,False
+2026-02-01,Manufacturing,97.2,False
+2026-03-01,Manufacturing,95.1,False
+2026-04-01,Manufacturing,96.0,False
+2026-05-01,Manufacturing,96.5,False
+2026-06-01,Manufacturing,95.4,False
+2026-07-01,Manufacturing,94.9,False
+2026-08-01,Manufacturing,92.2,False
+2026-09-01,Manufacturing,91.1,False
+2026-10-01,Manufacturing,92.3,False
+2023-04-01,Mining and Quarrying,106.8,False
+2023-05-01,Mining and Quarrying,105.5,False
+2023-06-01,Mining and Quarrying,105.0,False
+2023-07-01,Mining and Quarrying,100.2,False
+2023-08-01,Mining and Quarrying,98.1,False
+2023-09-01,Mining and Quarrying,99.35,True
+2023-10-01,Mining and Quarrying,100.6,False
+2023-11-01,Mining and Quarrying,103.4,False
+2023-12-01,Mining and Quarrying,106.0,False
+2024-01-01,Mining and Quarrying,112.6,False
+2024-02-01,Mining and Quarrying,112.5,True
+2024-03-01,Mining and Quarrying,112.4,False
+2024-04-01,Mining and Quarrying,114.3,False
+2024-05-01,Mining and Quarrying,108.5,False
+2024-06-01,Mining and Quarrying,108.9,False
+2024-07-01,Mining and Quarrying,102.9,False
+2024-08-01,Mining and Quarrying,99.9,False
+2024-09-01,Mining and Quarrying,97.8,False
+2024-10-01,Mining and Quarrying,103.5,False
+2024-11-01,Mining and Quarrying,103.4,False
+2024-12-01,Mining and Quarrying,107.0,False
+2025-01-01,Mining and Quarrying,111.3,False
+2025-02-01,Mining and Quarrying,116.5,False
+2025-03-01,Mining and Quarrying,117.4,False
+2025-04-01,Mining and Quarrying,116.6,False
+2025-05-01,Mining and Quarrying,113.9,False
+2025-06-01,Mining and Quarrying,114.0,False
+2025-07-01,Mining and Quarrying,104.3,False
+2025-08-01,Mining and Quarrying,101.3,False
+2025-09-01,Mining and Quarrying,99.7,False
+2025-10-01,Mining and Quarrying,104.3,False
+2025-11-01,Mining and Quarrying,108.6,False
+2025-12-01,Mining and Quarrying,109.9,False
+2026-01-01,Mining and Quarrying,112.3,False
+2026-02-01,Mining and Quarrying,115.5,False
+2026-03-01,Mining and Quarrying,120.2,False
+2026-04-01,Mining and Quarrying,119.5,False
+2026-05-01,Mining and Quarrying,116.3,False
+2026-06-01,Mining and Quarrying,109.6,False
+2026-07-01,Mining and Quarrying,107.9,False
+2026-08-01,Mining and Quarrying,104.9,False
+2026-09-01,Mining and Quarrying,104.2,False
+2026-10-01,Mining and Quarrying,107.0,False
+2023-04-01,Primary Goods,102.2,False
+2023-05-01,Primary Goods,101.4,False
+2023-06-01,Primary Goods,94.5,False
+2023-07-01,Primary Goods,90.8,False
+2023-08-01,Primary Goods,89.6,False
+2023-09-01,Primary Goods,87.3,False
+2023-10-01,Primary Goods,88.7,False
+2023-11-01,Primary Goods,91.4,False
+2023-12-01,Primary Goods,95.8,False
+2024-01-01,Primary Goods,100.8,False
+2024-02-01,Primary Goods,102.1,False
+2024-03-01,Primary Goods,103.8,False
+2024-04-01,Primary Goods,99.6,False
+2024-05-01,Primary Goods,99.0,False
+2024-06-01,Primary Goods,94.1,False
+2024-07-01,Primary Goods,89.7,False
+2024-08-01,Primary Goods,87.2,False
+2024-09-01,Primary Goods,86.7,False
+2024-10-01,Primary Goods,89.1,False
+2024-11-01,Primary Goods,89.3,False
+2024-12-01,Primary Goods,94.7,False
+2025-01-01,Primary Goods,98.0,False
+2025-02-01,Primary Goods,101.0,False
+2025-03-01,Primary Goods,103.5,False
+2025-04-01,Primary Goods,101.8,False
+2025-05-01,Primary Goods,99.8,False
+2025-06-01,Primary Goods,94.2,False
+2025-07-01,Primary Goods,89.6,False
+2025-08-01,Primary Goods,87.2,False
+2025-09-01,Primary Goods,86.6,False
+2025-10-01,Primary Goods,87.5,False
+2025-11-01,Primary Goods,88.9,False
+2025-12-01,Primary Goods,94.1,False
+2026-01-01,Primary Goods,98.1,False
+2026-02-01,Primary Goods,103.5,False
+2026-03-01,Primary Goods,103.8,False
+2026-04-01,Primary Goods,99.6,False
+2026-05-01,Primary Goods,97.3,False
+2026-06-01,Primary Goods,92.0,False
+2026-07-01,Primary Goods,89.0,False
+2026-08-01,Primary Goods,87.1,False
+2026-09-01,Primary Goods,87.0,False
+2026-10-01,Primary Goods,85.8,False
+2023-04-01,"Water Supply, Sewerage and Waste Management",103.9,False
+2023-05-01,"Water Supply, Sewerage and Waste Management",102.4,False
+2023-06-01,"Water Supply, Sewerage and Waste Management",101.3,False
+2023-07-01,"Water Supply, Sewerage and Waste Management",101.5,False
+2023-08-01,"Water Supply, Sewerage and Waste Management",98.9,False
+2023-09-01,"Water Supply, Sewerage and Waste Management",98.1,False
+2023-10-01,"Water Supply, Sewerage and Waste Management",97.4,False
+2023-11-01,"Water Supply, Sewerage and Waste Management",98.1,False
+2023-12-01,"Water Supply, Sewerage and Waste Management",102.0,False
+2024-01-01,"Water Supply, Sewerage and Waste Management",104.8,False
+2024-02-01,"Water Supply, Sewerage and Waste Management",109.3,False
+2024-03-01,"Water Supply, Sewerage and Waste Management",107.5,False
+2024-04-01,"Water Supply, Sewerage and Waste Management",108.5,False
+2024-05-01,"Water Supply, Sewerage and Waste Management",105.0,False
+2024-06-01,"Water Supply, Sewerage and Waste Management",102.2,False
+2024-07-01,"Water Supply, Sewerage and Waste Management",100.8,False
+2024-08-01,"Water Supply, Sewerage and Waste Management",100.0,False
+2024-09-01,"Water Supply, Sewerage and Waste Management",104.0,False
+2024-10-01,"Water Supply, Sewerage and Waste Management",100.2,False
+2024-11-01,"Water Supply, Sewerage and Waste Management",104.4,False
+2024-12-01,"Water Supply, Sewerage and Waste Management",103.9,False
+2025-01-01,"Water Supply, Sewerage and Waste Management",108.8,False
+2025-02-01,"Water Supply, Sewerage and Waste Management",109.6,False
+2025-03-01,"Water Supply, Sewerage and Waste Management",109.5,False
+2025-04-01,"Water Supply, Sewerage and Waste Management",109.4,False
+2025-05-01,"Water Supply, Sewerage and Waste Management",107.2,False
+2025-06-01,"Water Supply, Sewerage and Waste Management",107.2,False
+2025-07-01,"Water Supply, Sewerage and Waste Management",104.1,False
+2025-08-01,"Water Supply, Sewerage and Waste Management",101.7,False
+2025-09-01,"Water Supply, Sewerage and Waste Management",101.3,False
+2025-10-01,"Water Supply, Sewerage and Waste Management",104.2,False
+2025-11-01,"Water Supply, Sewerage and Waste Management",108.0,False
+2025-12-01,"Water Supply, Sewerage and Waste Management",108.0,False
+2026-01-01,"Water Supply, Sewerage and Waste Management",109.7,False
+2026-02-01,"Water Supply, Sewerage and Waste Management",111.9,False
+2026-03-01,"Water Supply, Sewerage and Waste Management",114.2,False
+2026-04-01,"Water Supply, Sewerage and Waste Management",112.2,False
+2026-05-01,"Water Supply, Sewerage and Waste Management",110.0,False
+2026-06-01,"Water Supply, Sewerage and Waste Management",110.6,False
+2026-07-01,"Water Supply, Sewerage and Waste Management",107.9,False
+2026-08-01,"Water Supply, Sewerage and Waste Management",108.4,False
+2026-09-01,"Water Supply, Sewerage and Waste Management",106.0,False
+2026-10-01,"Water Supply, Sewerage and Waste Management",104.5,False

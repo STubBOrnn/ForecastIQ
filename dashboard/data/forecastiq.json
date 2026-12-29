@@ -1,0 +1,4096 @@
+{
+  "metadata": {
+    "project": "ForecastIQ",
+    "schema_version": "1.0",
+    "generated_at": "2026-12-29T16:29:51Z",
+    "is_synthetic": true,
+    "data_source": "SYNTHETIC TEST DATA - NOT REAL IIP VALUES",
+    "data_source_url": null,
+    "base_year": "2022-23 = 100",
+    "unit": "Index (base year = 100)",
+    "frequency": "monthly",
+    "last_actual_date": "2026-10-01",
+    "forecast_horizon_months": 4,
+    "interval_width": 0.8,
+    "model": {
+      "name": "Prophet",
+      "params": {
+        "growth": "linear",
+        "yearly_seasonality": 5,
+        "weekly_seasonality": false,
+        "daily_seasonality": false,
+        "seasonality_mode": "additive",
+        "changepoint_prior_scale": 0.05,
+        "interval_width": 0.8
+      }
+    },
+    "insights_method": "rule-based (no large language model)"
+  },
+  "sectors": [
+    {
+      "id": "mining",
+      "name": "Mining and Quarrying",
+      "group": "Sectoral",
+      "history": [
+        {
+          "date": "2023-04-01",
+          "value": 106.8,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": null,
+          "imputed": false
+        },
+        {
+          "date": "2023-05-01",
+          "value": 105.5,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -1.22,
+          "imputed": false
+        },
+        {
+          "date": "2023-06-01",
+          "value": 105.0,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -0.47,
+          "imputed": false
+        },
+        {
+          "date": "2023-07-01",
+          "value": 100.2,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -4.57,
+          "imputed": false
+        },
+        {
+          "date": "2023-08-01",
+          "value": 98.1,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -2.1,
+          "imputed": false
+        },
+        {
+          "date": "2023-09-01",
+          "value": 99.35,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 1.27,
+          "imputed": true
+        },
+        {
+          "date": "2023-10-01",
+          "value": 100.6,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 1.26,
+          "imputed": false
+        },
+        {
+          "date": "2023-11-01",
+          "value": 103.4,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 2.78,
+          "imputed": false
+        },
+        {
+          "date": "2023-12-01",
+          "value": 106.0,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 2.51,
+          "imputed": false
+        },
+        {
+          "date": "2024-01-01",
+          "value": 112.6,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 6.23,
+          "imputed": false
+        },
+        {
+          "date": "2024-02-01",
+          "value": 112.5,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -0.09,
+          "imputed": true
+        },
+        {
+          "date": "2024-03-01",
+          "value": 112.4,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -0.09,
+          "imputed": false
+        },
+        {
+          "date": "2024-04-01",
+          "value": 114.3,
+          "yoy_growth_pct": 7.02,
+          "mom_growth_pct": 1.69,
+          "imputed": false
+        },
+        {
+          "date": "2024-05-01",
+          "value": 108.5,
+          "yoy_growth_pct": 2.84,
+          "mom_growth_pct": -5.07,
+          "imputed": false
+        },
+        {
+          "date": "2024-06-01",
+          "value": 108.9,
+          "yoy_growth_pct": 3.71,
+          "mom_growth_pct": 0.37,
+          "imputed": false
+        },
+        {
+          "date": "2024-07-01",
+          "value": 102.9,
+          "yoy_growth_pct": 2.69,
+          "mom_growth_pct": -5.51,
+          "imputed": false
+        },
+        {
+          "date": "2024-08-01",
+          "value": 99.9,
+          "yoy_growth_pct": 1.83,
+          "mom_growth_pct": -2.92,
+          "imputed": false
+        },
+        {
+          "date": "2024-09-01",
+          "value": 97.8,
+          "yoy_growth_pct": -1.56,
+          "mom_growth_pct": -2.1,
+          "imputed": false
+        },
+        {
+          "date": "2024-10-01",
+          "value": 103.5,
+          "yoy_growth_pct": 2.88,
+          "mom_growth_pct": 5.83,
+          "imputed": false
+        },
+        {
+          "date": "2024-11-01",
+          "value": 103.4,
+          "yoy_growth_pct": 0.0,
+          "mom_growth_pct": -0.1,
+          "imputed": false
+        },
+        {
+          "date": "2024-12-01",
+          "value": 107.0,
+          "yoy_growth_pct": 0.94,
+          "mom_growth_pct": 3.48,
+          "imputed": false
+        },
+        {
+          "date": "2025-01-01",
+          "value": 111.3,
+          "yoy_growth_pct": -1.15,
+          "mom_growth_pct": 4.02,
+          "imputed": false
+        },
+        {
+          "date": "2025-02-01",
+          "value": 116.5,
+          "yoy_growth_pct": 3.56,
+          "mom_growth_pct": 4.67,
+          "imputed": false
+        },
+        {
+          "date": "2025-03-01",
+          "value": 117.4,
+          "yoy_growth_pct": 4.45,
+          "mom_growth_pct": 0.77,
+          "imputed": false
+        },
+        {
+          "date": "2025-04-01",
+          "value": 116.6,
+          "yoy_growth_pct": 2.01,
+          "mom_growth_pct": -0.68,
+          "imputed": false
+        },
+        {
+          "date": "2025-05-01",
+          "value": 113.9,
+          "yoy_growth_pct": 4.98,
+          "mom_growth_pct": -2.32,
+          "imputed": false
+        },
+        {
+          "date": "2025-06-01",
+          "value": 114.0,
+          "yoy_growth_pct": 4.68,
+          "mom_growth_pct": 0.09,
+          "imputed": false
+        },
+        {
+          "date": "2025-07-01",
+          "value": 104.3,
+          "yoy_growth_pct": 1.36,
+          "mom_growth_pct": -8.51,
+          "imputed": false
+        },
+        {
+          "date": "2025-08-01",
+          "value": 101.3,
+          "yoy_growth_pct": 1.4,
+          "mom_growth_pct": -2.88,
+          "imputed": false
+        },
+        {
+          "date": "2025-09-01",
+          "value": 99.7,
+          "yoy_growth_pct": 1.94,
+          "mom_growth_pct": -1.58,
+          "imputed": false
+        },
+        {
+          "date": "2025-10-01",
+          "value": 104.3,
+          "yoy_growth_pct": 0.77,
+          "mom_growth_pct": 4.61,
+          "imputed": false
+        },
+        {
+          "date": "2025-11-01",
+          "value": 108.6,
+          "yoy_growth_pct": 5.03,
+          "mom_growth_pct": 4.12,
+          "imputed": false
+        },
+        {
+          "date": "2025-12-01",
+          "value": 109.9,
+          "yoy_growth_pct": 2.71,
+          "mom_growth_pct": 1.2,
+          "imputed": false
+        },
+        {
+          "date": "2026-01-01",
+          "value": 112.3,
+          "yoy_growth_pct": 0.9,
+          "mom_growth_pct": 2.18,
+          "imputed": false
+        },
+        {
+          "date": "2026-02-01",
+          "value": 115.5,
+          "yoy_growth_pct": -0.86,
+          "mom_growth_pct": 2.85,
+          "imputed": false
+        },
+        {
+          "date": "2026-03-01",
+          "value": 120.2,
+          "yoy_growth_pct": 2.39,
+          "mom_growth_pct": 4.07,
+          "imputed": false
+        },
+        {
+          "date": "2026-04-01",
+          "value": 119.5,
+          "yoy_growth_pct": 2.49,
+          "mom_growth_pct": -0.58,
+          "imputed": false
+        },
+        {
+          "date": "2026-05-01",
+          "value": 116.3,
+          "yoy_growth_pct": 2.11,
+          "mom_growth_pct": -2.68,
+          "imputed": false
+        },
+        {
+          "date": "2026-06-01",
+          "value": 109.6,
+          "yoy_growth_pct": -3.86,
+          "mom_growth_pct": -5.76,
+          "imputed": false
+        },
+        {
+          "date": "2026-07-01",
+          "value": 107.9,
+          "yoy_growth_pct": 3.45,
+          "mom_growth_pct": -1.55,
+          "imputed": false
+        },
+        {
+          "date": "2026-08-01",
+          "value": 104.9,
+          "yoy_growth_pct": 3.55,
+          "mom_growth_pct": -2.78,
+          "imputed": false
+        },
+        {
+          "date": "2026-09-01",
+          "value": 104.2,
+          "yoy_growth_pct": 4.51,
+          "mom_growth_pct": -0.67,
+          "imputed": false
+        },
+        {
+          "date": "2026-10-01",
+          "value": 107.0,
+          "yoy_growth_pct": 2.59,
+          "mom_growth_pct": 2.69,
+          "imputed": false
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2026-11-01",
+          "yhat": 109.67,
+          "yhat_lower": 107.9,
+          "yhat_upper": 111.62
+        },
+        {
+          "date": "2026-12-01",
+          "yhat": 111.7,
+          "yhat_lower": 109.8,
+          "yhat_upper": 113.49
+        },
+        {
+          "date": "2027-01-01",
+          "yhat": 116.58,
+          "yhat_lower": 114.82,
+          "yhat_upper": 118.55
+        },
+        {
+          "date": "2027-02-01",
+          "yhat": 118.88,
+          "yhat_lower": 116.98,
+          "yhat_upper": 120.77
+        }
+      ],
+      "backtest": [
+        {
+          "date": "2026-07-01",
+          "actual": 107.9,
+          "predicted": 107.08,
+          "lower": 105.22,
+          "upper": 109.03
+        },
+        {
+          "date": "2026-08-01",
+          "actual": 104.9,
+          "predicted": 103.68,
+          "lower": 101.76,
+          "upper": 105.54
+        },
+        {
+          "date": "2026-09-01",
+          "actual": 104.2,
+          "predicted": 103.11,
+          "lower": 101.26,
+          "upper": 104.85
+        },
+        {
+          "date": "2026-10-01",
+          "actual": 107.0,
+          "predicted": 106.44,
+          "lower": 104.55,
+          "upper": 108.37
+        }
+      ],
+      "metrics": {
+        "test_start": "2026-07-01",
+        "test_end": "2026-10-01",
+        "holdout_mae": 0.92,
+        "holdout_rmse": 0.96,
+        "holdout_mape": 0.87,
+        "holdout_interval_coverage_pct": 100.0,
+        "cv_mae": 1.88,
+        "cv_mape": 1.67,
+        "cv_folds": 3,
+        "cv_naive_mae": 4.91,
+        "cv_seasonal_naive_mae": 3.08,
+        "best_baseline": "seasonal naive",
+        "best_baseline_mae": 3.08,
+        "beats_best_baseline": true
+      },
+      "summary": {
+        "name": "Mining and Quarrying",
+        "holdout_points": 4,
+        "holdout_inside_interval": 4,
+        "last_actual_date": "2026-10-01",
+        "last_actual_value": 107.0,
+        "latest_label": "Oct 2026",
+        "latest_yoy_pct": 2.59,
+        "forecast_end_date": "2027-02-01",
+        "forecast_end_label": "Feb 2027",
+        "forecast_end_value": 118.88,
+        "forecast_change_pct": 11.1,
+        "forecast_yoy_pct": 2.93,
+        "mom_volatility_pct": 3.34,
+        "avg_interval_width_pct": 3.27,
+        "beats_best_baseline": true,
+        "best_baseline": "seasonal naive",
+        "holdout_mape": 0.87
+      }
+    },
+    {
+      "id": "manufacturing",
+      "name": "Manufacturing",
+      "group": "Sectoral",
+      "history": [
+        {
+          "date": "2023-04-01",
+          "value": 97.6,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": null,
+          "imputed": false
+        },
+        {
+          "date": "2023-05-01",
+          "value": 91.6,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -6.15,
+          "imputed": false
+        },
+        {
+          "date": "2023-06-01",
+          "value": 93.4,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 1.97,
+          "imputed": false
+        },
+        {
+          "date": "2023-07-01",
+          "value": 92.0,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -1.5,
+          "imputed": false
+        },
+        {
+          "date": "2023-08-01",
+          "value": 90.8,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -1.3,
+          "imputed": false
+        },
+        {
+          "date": "2023-09-01",
+          "value": 91.5,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 0.77,
+          "imputed": false
+        },
+        {
+          "date": "2023-10-01",
+          "value": 96.2,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 5.14,
+          "imputed": false
+        },
+        {
+          "date": "2023-11-01",
+          "value": 91.0,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -5.41,
+          "imputed": false
+        },
+        {
+          "date": "2023-12-01",
+          "value": 96.7,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 6.26,
+          "imputed": false
+        },
+        {
+          "date": "2024-01-01",
+          "value": 91.0,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -5.89,
+          "imputed": false
+        },
+        {
+          "date": "2024-02-01",
+          "value": 95.2,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 4.62,
+          "imputed": false
+        },
+        {
+          "date": "2024-03-01",
+          "value": 96.7,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 1.58,
+          "imputed": false
+        },
+        {
+          "date": "2024-04-01",
+          "value": 97.5,
+          "yoy_growth_pct": -0.1,
+          "mom_growth_pct": 0.83,
+          "imputed": false
+        },
+        {
+          "date": "2024-05-01",
+          "value": 97.1,
+          "yoy_growth_pct": 6.0,
+          "mom_growth_pct": -0.41,
+          "imputed": false
+        },
+        {
+          "date": "2024-06-01",
+          "value": 96.2,
+          "yoy_growth_pct": 3.0,
+          "mom_growth_pct": -0.93,
+          "imputed": false
+        },
+        {
+          "date": "2024-07-01",
+          "value": 92.3,
+          "yoy_growth_pct": 0.33,
+          "mom_growth_pct": -4.05,
+          "imputed": false
+        },
+        {
+          "date": "2024-08-01",
+          "value": 91.3,
+          "yoy_growth_pct": 0.55,
+          "mom_growth_pct": -1.08,
+          "imputed": false
+        },
+        {
+          "date": "2024-09-01",
+          "value": 94.4,
+          "yoy_growth_pct": 3.17,
+          "mom_growth_pct": 3.4,
+          "imputed": false
+        },
+        {
+          "date": "2024-10-01",
+          "value": 92.0,
+          "yoy_growth_pct": -4.37,
+          "mom_growth_pct": -2.54,
+          "imputed": false
+        },
+        {
+          "date": "2024-11-01",
+          "value": 90.0,
+          "yoy_growth_pct": -1.1,
+          "mom_growth_pct": -2.17,
+          "imputed": false
+        },
+        {
+          "date": "2024-12-01",
+          "value": 91.4,
+          "yoy_growth_pct": -5.48,
+          "mom_growth_pct": 1.56,
+          "imputed": false
+        },
+        {
+          "date": "2025-01-01",
+          "value": 92.9,
+          "yoy_growth_pct": 2.09,
+          "mom_growth_pct": 1.64,
+          "imputed": false
+        },
+        {
+          "date": "2025-02-01",
+          "value": 97.3,
+          "yoy_growth_pct": 2.21,
+          "mom_growth_pct": 4.74,
+          "imputed": false
+        },
+        {
+          "date": "2025-03-01",
+          "value": 96.6,
+          "yoy_growth_pct": -0.1,
+          "mom_growth_pct": -0.72,
+          "imputed": false
+        },
+        {
+          "date": "2025-04-01",
+          "value": 97.8,
+          "yoy_growth_pct": 0.31,
+          "mom_growth_pct": 1.24,
+          "imputed": false
+        },
+        {
+          "date": "2025-05-01",
+          "value": 94.2,
+          "yoy_growth_pct": -2.99,
+          "mom_growth_pct": -3.68,
+          "imputed": false
+        },
+        {
+          "date": "2025-06-01",
+          "value": 94.6,
+          "yoy_growth_pct": -1.66,
+          "mom_growth_pct": 0.42,
+          "imputed": false
+        },
+        {
+          "date": "2025-07-01",
+          "value": 94.8,
+          "yoy_growth_pct": 2.71,
+          "mom_growth_pct": 0.21,
+          "imputed": false
+        },
+        {
+          "date": "2025-08-01",
+          "value": 91.7,
+          "yoy_growth_pct": 0.44,
+          "mom_growth_pct": -3.27,
+          "imputed": false
+        },
+        {
+          "date": "2025-09-01",
+          "value": 93.3,
+          "yoy_growth_pct": -1.17,
+          "mom_growth_pct": 1.74,
+          "imputed": false
+        },
+        {
+          "date": "2025-10-01",
+          "value": 90.8,
+          "yoy_growth_pct": -1.3,
+          "mom_growth_pct": -2.68,
+          "imputed": false
+        },
+        {
+          "date": "2025-11-01",
+          "value": 92.3,
+          "yoy_growth_pct": 2.56,
+          "mom_growth_pct": 1.65,
+          "imputed": false
+        },
+        {
+          "date": "2025-12-01",
+          "value": 93.3,
+          "yoy_growth_pct": 2.08,
+          "mom_growth_pct": 1.08,
+          "imputed": false
+        },
+        {
+          "date": "2026-01-01",
+          "value": 92.2,
+          "yoy_growth_pct": -0.75,
+          "mom_growth_pct": -1.18,
+          "imputed": false
+        },
+        {
+          "date": "2026-02-01",
+          "value": 97.2,
+          "yoy_growth_pct": -0.1,
+          "mom_growth_pct": 5.42,
+          "imputed": false
+        },
+        {
+          "date": "2026-03-01",
+          "value": 95.1,
+          "yoy_growth_pct": -1.55,
+          "mom_growth_pct": -2.16,
+          "imputed": false
+        },
+        {
+          "date": "2026-04-01",
+          "value": 96.0,
+          "yoy_growth_pct": -1.84,
+          "mom_growth_pct": 0.95,
+          "imputed": false
+        },
+        {
+          "date": "2026-05-01",
+          "value": 96.5,
+          "yoy_growth_pct": 2.44,
+          "mom_growth_pct": 0.52,
+          "imputed": false
+        },
+        {
+          "date": "2026-06-01",
+          "value": 95.4,
+          "yoy_growth_pct": 0.85,
+          "mom_growth_pct": -1.14,
+          "imputed": false
+        },
+        {
+          "date": "2026-07-01",
+          "value": 94.9,
+          "yoy_growth_pct": 0.11,
+          "mom_growth_pct": -0.52,
+          "imputed": false
+        },
+        {
+          "date": "2026-08-01",
+          "value": 92.2,
+          "yoy_growth_pct": 0.55,
+          "mom_growth_pct": -2.85,
+          "imputed": false
+        },
+        {
+          "date": "2026-09-01",
+          "value": 91.1,
+          "yoy_growth_pct": -2.36,
+          "mom_growth_pct": -1.19,
+          "imputed": false
+        },
+        {
+          "date": "2026-10-01",
+          "value": 92.3,
+          "yoy_growth_pct": 1.65,
+          "mom_growth_pct": 1.32,
+          "imputed": false
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2026-11-01",
+          "yhat": 91.8,
+          "yhat_lower": 90.03,
+          "yhat_upper": 93.74
+        },
+        {
+          "date": "2026-12-01",
+          "yhat": 93.19,
+          "yhat_lower": 91.3,
+          "yhat_upper": 94.95
+        },
+        {
+          "date": "2027-01-01",
+          "yhat": 92.67,
+          "yhat_lower": 90.93,
+          "yhat_upper": 94.64
+        },
+        {
+          "date": "2027-02-01",
+          "yhat": 95.85,
+          "yhat_lower": 93.96,
+          "yhat_upper": 97.75
+        }
+      ],
+      "backtest": [
+        {
+          "date": "2026-07-01",
+          "actual": 94.9,
+          "predicted": 93.81,
+          "lower": 91.94,
+          "upper": 95.75
+        },
+        {
+          "date": "2026-08-01",
+          "actual": 92.2,
+          "predicted": 90.83,
+          "lower": 88.9,
+          "upper": 92.7
+        },
+        {
+          "date": "2026-09-01",
+          "actual": 91.1,
+          "predicted": 93.78,
+          "lower": 91.95,
+          "upper": 95.54
+        },
+        {
+          "date": "2026-10-01",
+          "actual": 92.3,
+          "predicted": 92.54,
+          "lower": 90.67,
+          "upper": 94.46
+        }
+      ],
+      "metrics": {
+        "test_start": "2026-07-01",
+        "test_end": "2026-10-01",
+        "holdout_mae": 1.35,
+        "holdout_rmse": 1.61,
+        "holdout_mape": 1.46,
+        "holdout_interval_coverage_pct": 75.0,
+        "cv_mae": 1.29,
+        "cv_mape": 1.37,
+        "cv_folds": 3,
+        "cv_naive_mae": 2.39,
+        "cv_seasonal_naive_mae": 1.31,
+        "best_baseline": "seasonal naive",
+        "best_baseline_mae": 1.31,
+        "beats_best_baseline": true
+      },
+      "summary": {
+        "name": "Manufacturing",
+        "holdout_points": 4,
+        "holdout_inside_interval": 3,
+        "last_actual_date": "2026-10-01",
+        "last_actual_value": 92.3,
+        "latest_label": "Oct 2026",
+        "latest_yoy_pct": 1.65,
+        "forecast_end_date": "2027-02-01",
+        "forecast_end_label": "Feb 2027",
+        "forecast_end_value": 95.85,
+        "forecast_change_pct": 3.85,
+        "forecast_yoy_pct": -1.39,
+        "mom_volatility_pct": 2.96,
+        "avg_interval_width_pct": 3.98,
+        "beats_best_baseline": true,
+        "best_baseline": "seasonal naive",
+        "holdout_mape": 1.46
+      }
+    },
+    {
+      "id": "electricity_gas",
+      "name": "Electricity and Gas Supply",
+      "group": "Sectoral",
+      "history": [
+        {
+          "date": "2023-04-01",
+          "value": 101.4,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": null,
+          "imputed": false
+        },
+        {
+          "date": "2023-05-01",
+          "value": 96.5,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -4.83,
+          "imputed": false
+        },
+        {
+          "date": "2023-06-01",
+          "value": 96.5,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 0.0,
+          "imputed": false
+        },
+        {
+          "date": "2023-07-01",
+          "value": 99.9,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 3.52,
+          "imputed": false
+        },
+        {
+          "date": "2023-08-01",
+          "value": 94.0,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -5.91,
+          "imputed": false
+        },
+        {
+          "date": "2023-09-01",
+          "value": 96.7,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 2.87,
+          "imputed": false
+        },
+        {
+          "date": "2023-10-01",
+          "value": 92.1,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -4.76,
+          "imputed": false
+        },
+        {
+          "date": "2023-11-01",
+          "value": 95.2,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 3.37,
+          "imputed": false
+        },
+        {
+          "date": "2023-12-01",
+          "value": 94.3,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -0.95,
+          "imputed": false
+        },
+        {
+          "date": "2024-01-01",
+          "value": 97.5,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 3.39,
+          "imputed": false
+        },
+        {
+          "date": "2024-02-01",
+          "value": 101.8,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 4.41,
+          "imputed": false
+        },
+        {
+          "date": "2024-03-01",
+          "value": 94.7,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -6.97,
+          "imputed": false
+        },
+        {
+          "date": "2024-04-01",
+          "value": 100.5,
+          "yoy_growth_pct": -0.89,
+          "mom_growth_pct": 6.12,
+          "imputed": false
+        },
+        {
+          "date": "2024-05-01",
+          "value": 98.8,
+          "yoy_growth_pct": 2.38,
+          "mom_growth_pct": -1.69,
+          "imputed": false
+        },
+        {
+          "date": "2024-06-01",
+          "value": 94.9,
+          "yoy_growth_pct": -1.66,
+          "mom_growth_pct": -3.95,
+          "imputed": false
+        },
+        {
+          "date": "2024-07-01",
+          "value": 90.9,
+          "yoy_growth_pct": -9.01,
+          "mom_growth_pct": -4.21,
+          "imputed": false
+        },
+        {
+          "date": "2024-08-01",
+          "value": 94.2,
+          "yoy_growth_pct": 0.21,
+          "mom_growth_pct": 3.63,
+          "imputed": false
+        },
+        {
+          "date": "2024-09-01",
+          "value": 92.0,
+          "yoy_growth_pct": -4.86,
+          "mom_growth_pct": -2.34,
+          "imputed": false
+        },
+        {
+          "date": "2024-10-01",
+          "value": 94.5,
+          "yoy_growth_pct": 2.61,
+          "mom_growth_pct": 2.72,
+          "imputed": false
+        },
+        {
+          "date": "2024-11-01",
+          "value": 94.8,
+          "yoy_growth_pct": -0.42,
+          "mom_growth_pct": 0.32,
+          "imputed": false
+        },
+        {
+          "date": "2024-12-01",
+          "value": 100.8,
+          "yoy_growth_pct": 6.89,
+          "mom_growth_pct": 6.33,
+          "imputed": false
+        },
+        {
+          "date": "2025-01-01",
+          "value": 96.7,
+          "yoy_growth_pct": -0.82,
+          "mom_growth_pct": -4.07,
+          "imputed": false
+        },
+        {
+          "date": "2025-02-01",
+          "value": 95.4,
+          "yoy_growth_pct": -6.29,
+          "mom_growth_pct": -1.34,
+          "imputed": false
+        },
+        {
+          "date": "2025-03-01",
+          "value": 99.2,
+          "yoy_growth_pct": 4.75,
+          "mom_growth_pct": 3.98,
+          "imputed": false
+        },
+        {
+          "date": "2025-04-01",
+          "value": 98.9,
+          "yoy_growth_pct": -1.59,
+          "mom_growth_pct": -0.3,
+          "imputed": false
+        },
+        {
+          "date": "2025-05-01",
+          "value": 101.1,
+          "yoy_growth_pct": 2.33,
+          "mom_growth_pct": 2.22,
+          "imputed": false
+        },
+        {
+          "date": "2025-06-01",
+          "value": 98.0,
+          "yoy_growth_pct": 3.27,
+          "mom_growth_pct": -3.07,
+          "imputed": false
+        },
+        {
+          "date": "2025-07-01",
+          "value": 95.1,
+          "yoy_growth_pct": 4.62,
+          "mom_growth_pct": -2.96,
+          "imputed": false
+        },
+        {
+          "date": "2025-08-01",
+          "value": 97.2,
+          "yoy_growth_pct": 3.18,
+          "mom_growth_pct": 2.21,
+          "imputed": false
+        },
+        {
+          "date": "2025-09-01",
+          "value": 89.1,
+          "yoy_growth_pct": -3.15,
+          "mom_growth_pct": -8.33,
+          "imputed": false
+        },
+        {
+          "date": "2025-10-01",
+          "value": 90.9,
+          "yoy_growth_pct": -3.81,
+          "mom_growth_pct": 2.02,
+          "imputed": false
+        },
+        {
+          "date": "2025-11-01",
+          "value": 91.1,
+          "yoy_growth_pct": -3.9,
+          "mom_growth_pct": 0.22,
+          "imputed": false
+        },
+        {
+          "date": "2025-12-01",
+          "value": 94.0,
+          "yoy_growth_pct": -6.75,
+          "mom_growth_pct": 3.18,
+          "imputed": false
+        },
+        {
+          "date": "2026-01-01",
+          "value": 92.4,
+          "yoy_growth_pct": -4.45,
+          "mom_growth_pct": -1.7,
+          "imputed": false
+        },
+        {
+          "date": "2026-02-01",
+          "value": 99.2,
+          "yoy_growth_pct": 3.98,
+          "mom_growth_pct": 7.36,
+          "imputed": false
+        },
+        {
+          "date": "2026-03-01",
+          "value": 97.0,
+          "yoy_growth_pct": -2.22,
+          "mom_growth_pct": -2.22,
+          "imputed": false
+        },
+        {
+          "date": "2026-04-01",
+          "value": 92.9,
+          "yoy_growth_pct": -6.07,
+          "mom_growth_pct": -4.23,
+          "imputed": false
+        },
+        {
+          "date": "2026-05-01",
+          "value": 93.1,
+          "yoy_growth_pct": -7.91,
+          "mom_growth_pct": 0.22,
+          "imputed": false
+        },
+        {
+          "date": "2026-06-01",
+          "value": 95.5,
+          "yoy_growth_pct": -2.55,
+          "mom_growth_pct": 2.58,
+          "imputed": false
+        },
+        {
+          "date": "2026-07-01",
+          "value": 95.5,
+          "yoy_growth_pct": 0.42,
+          "mom_growth_pct": 0.0,
+          "imputed": false
+        },
+        {
+          "date": "2026-08-01",
+          "value": 97.8,
+          "yoy_growth_pct": 0.62,
+          "mom_growth_pct": 2.41,
+          "imputed": false
+        },
+        {
+          "date": "2026-09-01",
+          "value": 100.0,
+          "yoy_growth_pct": 12.23,
+          "mom_growth_pct": 2.25,
+          "imputed": false
+        },
+        {
+          "date": "2026-10-01",
+          "value": 93.0,
+          "yoy_growth_pct": 2.31,
+          "mom_growth_pct": -7.0,
+          "imputed": false
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2026-11-01",
+          "yhat": 93.26,
+          "yhat_lower": 90.04,
+          "yhat_upper": 96.78
+        },
+        {
+          "date": "2026-12-01",
+          "yhat": 94.97,
+          "yhat_lower": 91.53,
+          "yhat_upper": 98.18
+        },
+        {
+          "date": "2027-01-01",
+          "yhat": 95.17,
+          "yhat_lower": 92.01,
+          "yhat_upper": 98.74
+        },
+        {
+          "date": "2027-02-01",
+          "yhat": 97.38,
+          "yhat_lower": 93.93,
+          "yhat_upper": 100.83
+        }
+      ],
+      "backtest": [
+        {
+          "date": "2026-07-01",
+          "actual": 95.5,
+          "predicted": 93.16,
+          "lower": 90.13,
+          "upper": 96.32
+        },
+        {
+          "date": "2026-08-01",
+          "actual": 97.8,
+          "predicted": 91.95,
+          "lower": 88.82,
+          "upper": 94.98
+        },
+        {
+          "date": "2026-09-01",
+          "actual": 100.0,
+          "predicted": 90.42,
+          "lower": 87.44,
+          "upper": 93.28
+        },
+        {
+          "date": "2026-10-01",
+          "actual": 93.0,
+          "predicted": 89.19,
+          "lower": 86.14,
+          "upper": 92.29
+        }
+      ],
+      "metrics": {
+        "test_start": "2026-07-01",
+        "test_end": "2026-10-01",
+        "holdout_mae": 5.4,
+        "holdout_rmse": 6.04,
+        "holdout_mape": 5.53,
+        "holdout_interval_coverage_pct": 25.0,
+        "cv_mae": 3.82,
+        "cv_mape": 4.01,
+        "cv_folds": 3,
+        "cv_naive_mae": 3.39,
+        "cv_seasonal_naive_mae": 4.28,
+        "best_baseline": "naive",
+        "best_baseline_mae": 3.39,
+        "beats_best_baseline": false
+      },
+      "summary": {
+        "name": "Electricity and Gas Supply",
+        "holdout_points": 4,
+        "holdout_inside_interval": 1,
+        "last_actual_date": "2026-10-01",
+        "last_actual_value": 93.0,
+        "latest_label": "Oct 2026",
+        "latest_yoy_pct": 2.31,
+        "forecast_end_date": "2027-02-01",
+        "forecast_end_label": "Feb 2027",
+        "forecast_end_value": 97.38,
+        "forecast_change_pct": 4.71,
+        "forecast_yoy_pct": -1.83,
+        "mom_volatility_pct": 3.9,
+        "avg_interval_width_pct": 7.1,
+        "beats_best_baseline": false,
+        "best_baseline": "naive",
+        "holdout_mape": 5.53
+      }
+    },
+    {
+      "id": "water_waste",
+      "name": "Water Supply, Sewerage and Waste Management",
+      "group": "Sectoral",
+      "history": [
+        {
+          "date": "2023-04-01",
+          "value": 103.9,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": null,
+          "imputed": false
+        },
+        {
+          "date": "2023-05-01",
+          "value": 102.4,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -1.44,
+          "imputed": false
+        },
+        {
+          "date": "2023-06-01",
+          "value": 101.3,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -1.07,
+          "imputed": false
+        },
+        {
+          "date": "2023-07-01",
+          "value": 101.5,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 0.2,
+          "imputed": false
+        },
+        {
+          "date": "2023-08-01",
+          "value": 98.9,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -2.56,
+          "imputed": false
+        },
+        {
+          "date": "2023-09-01",
+          "value": 98.1,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -0.81,
+          "imputed": false
+        },
+        {
+          "date": "2023-10-01",
+          "value": 97.4,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -0.71,
+          "imputed": false
+        },
+        {
+          "date": "2023-11-01",
+          "value": 98.1,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 0.72,
+          "imputed": false
+        },
+        {
+          "date": "2023-12-01",
+          "value": 102.0,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 3.98,
+          "imputed": false
+        },
+        {
+          "date": "2024-01-01",
+          "value": 104.8,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 2.75,
+          "imputed": false
+        },
+        {
+          "date": "2024-02-01",
+          "value": 109.3,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 4.29,
+          "imputed": false
+        },
+        {
+          "date": "2024-03-01",
+          "value": 107.5,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -1.65,
+          "imputed": false
+        },
+        {
+          "date": "2024-04-01",
+          "value": 108.5,
+          "yoy_growth_pct": 4.43,
+          "mom_growth_pct": 0.93,
+          "imputed": false
+        },
+        {
+          "date": "2024-05-01",
+          "value": 105.0,
+          "yoy_growth_pct": 2.54,
+          "mom_growth_pct": -3.23,
+          "imputed": false
+        },
+        {
+          "date": "2024-06-01",
+          "value": 102.2,
+          "yoy_growth_pct": 0.89,
+          "mom_growth_pct": -2.67,
+          "imputed": false
+        },
+        {
+          "date": "2024-07-01",
+          "value": 100.8,
+          "yoy_growth_pct": -0.69,
+          "mom_growth_pct": -1.37,
+          "imputed": false
+        },
+        {
+          "date": "2024-08-01",
+          "value": 100.0,
+          "yoy_growth_pct": 1.11,
+          "mom_growth_pct": -0.79,
+          "imputed": false
+        },
+        {
+          "date": "2024-09-01",
+          "value": 104.0,
+          "yoy_growth_pct": 6.01,
+          "mom_growth_pct": 4.0,
+          "imputed": false
+        },
+        {
+          "date": "2024-10-01",
+          "value": 100.2,
+          "yoy_growth_pct": 2.87,
+          "mom_growth_pct": -3.65,
+          "imputed": false
+        },
+        {
+          "date": "2024-11-01",
+          "value": 104.4,
+          "yoy_growth_pct": 6.42,
+          "mom_growth_pct": 4.19,
+          "imputed": false
+        },
+        {
+          "date": "2024-12-01",
+          "value": 103.9,
+          "yoy_growth_pct": 1.86,
+          "mom_growth_pct": -0.48,
+          "imputed": false
+        },
+        {
+          "date": "2025-01-01",
+          "value": 108.8,
+          "yoy_growth_pct": 3.82,
+          "mom_growth_pct": 4.72,
+          "imputed": false
+        },
+        {
+          "date": "2025-02-01",
+          "value": 109.6,
+          "yoy_growth_pct": 0.27,
+          "mom_growth_pct": 0.74,
+          "imputed": false
+        },
+        {
+          "date": "2025-03-01",
+          "value": 109.5,
+          "yoy_growth_pct": 1.86,
+          "mom_growth_pct": -0.09,
+          "imputed": false
+        },
+        {
+          "date": "2025-04-01",
+          "value": 109.4,
+          "yoy_growth_pct": 0.83,
+          "mom_growth_pct": -0.09,
+          "imputed": false
+        },
+        {
+          "date": "2025-05-01",
+          "value": 107.2,
+          "yoy_growth_pct": 2.1,
+          "mom_growth_pct": -2.01,
+          "imputed": false
+        },
+        {
+          "date": "2025-06-01",
+          "value": 107.2,
+          "yoy_growth_pct": 4.89,
+          "mom_growth_pct": 0.0,
+          "imputed": false
+        },
+        {
+          "date": "2025-07-01",
+          "value": 104.1,
+          "yoy_growth_pct": 3.27,
+          "mom_growth_pct": -2.89,
+          "imputed": false
+        },
+        {
+          "date": "2025-08-01",
+          "value": 101.7,
+          "yoy_growth_pct": 1.7,
+          "mom_growth_pct": -2.31,
+          "imputed": false
+        },
+        {
+          "date": "2025-09-01",
+          "value": 101.3,
+          "yoy_growth_pct": -2.6,
+          "mom_growth_pct": -0.39,
+          "imputed": false
+        },
+        {
+          "date": "2025-10-01",
+          "value": 104.2,
+          "yoy_growth_pct": 3.99,
+          "mom_growth_pct": 2.86,
+          "imputed": false
+        },
+        {
+          "date": "2025-11-01",
+          "value": 108.0,
+          "yoy_growth_pct": 3.45,
+          "mom_growth_pct": 3.65,
+          "imputed": false
+        },
+        {
+          "date": "2025-12-01",
+          "value": 108.0,
+          "yoy_growth_pct": 3.95,
+          "mom_growth_pct": 0.0,
+          "imputed": false
+        },
+        {
+          "date": "2026-01-01",
+          "value": 109.7,
+          "yoy_growth_pct": 0.83,
+          "mom_growth_pct": 1.57,
+          "imputed": false
+        },
+        {
+          "date": "2026-02-01",
+          "value": 111.9,
+          "yoy_growth_pct": 2.1,
+          "mom_growth_pct": 2.01,
+          "imputed": false
+        },
+        {
+          "date": "2026-03-01",
+          "value": 114.2,
+          "yoy_growth_pct": 4.29,
+          "mom_growth_pct": 2.06,
+          "imputed": false
+        },
+        {
+          "date": "2026-04-01",
+          "value": 112.2,
+          "yoy_growth_pct": 2.56,
+          "mom_growth_pct": -1.75,
+          "imputed": false
+        },
+        {
+          "date": "2026-05-01",
+          "value": 110.0,
+          "yoy_growth_pct": 2.61,
+          "mom_growth_pct": -1.96,
+          "imputed": false
+        },
+        {
+          "date": "2026-06-01",
+          "value": 110.6,
+          "yoy_growth_pct": 3.17,
+          "mom_growth_pct": 0.55,
+          "imputed": false
+        },
+        {
+          "date": "2026-07-01",
+          "value": 107.9,
+          "yoy_growth_pct": 3.65,
+          "mom_growth_pct": -2.44,
+          "imputed": false
+        },
+        {
+          "date": "2026-08-01",
+          "value": 108.4,
+          "yoy_growth_pct": 6.59,
+          "mom_growth_pct": 0.46,
+          "imputed": false
+        },
+        {
+          "date": "2026-09-01",
+          "value": 106.0,
+          "yoy_growth_pct": 4.64,
+          "mom_growth_pct": -2.21,
+          "imputed": false
+        },
+        {
+          "date": "2026-10-01",
+          "value": 104.5,
+          "yoy_growth_pct": 0.29,
+          "mom_growth_pct": -1.42,
+          "imputed": false
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2026-11-01",
+          "yhat": 109.04,
+          "yhat_lower": 107.58,
+          "yhat_upper": 110.64
+        },
+        {
+          "date": "2026-12-01",
+          "yhat": 110.41,
+          "yhat_lower": 108.84,
+          "yhat_upper": 111.86
+        },
+        {
+          "date": "2027-01-01",
+          "yhat": 113.33,
+          "yhat_lower": 111.9,
+          "yhat_upper": 114.95
+        },
+        {
+          "date": "2027-02-01",
+          "yhat": 116.1,
+          "yhat_lower": 114.54,
+          "yhat_upper": 117.67
+        }
+      ],
+      "backtest": [
+        {
+          "date": "2026-07-01",
+          "actual": 107.9,
+          "predicted": 107.61,
+          "lower": 106.1,
+          "upper": 109.18
+        },
+        {
+          "date": "2026-08-01",
+          "actual": 108.4,
+          "predicted": 105.9,
+          "lower": 104.34,
+          "upper": 107.41
+        },
+        {
+          "date": "2026-09-01",
+          "actual": 106.0,
+          "predicted": 106.66,
+          "lower": 105.18,
+          "upper": 108.08
+        },
+        {
+          "date": "2026-10-01",
+          "actual": 104.5,
+          "predicted": 106.37,
+          "lower": 104.85,
+          "upper": 107.91
+        }
+      ],
+      "metrics": {
+        "test_start": "2026-07-01",
+        "test_end": "2026-10-01",
+        "holdout_mae": 1.33,
+        "holdout_rmse": 1.6,
+        "holdout_mape": 1.25,
+        "holdout_interval_coverage_pct": 50.0,
+        "cv_mae": 1.34,
+        "cv_mape": 1.23,
+        "cv_folds": 3,
+        "cv_naive_mae": 3.52,
+        "cv_seasonal_naive_mae": 3.34,
+        "best_baseline": "seasonal naive",
+        "best_baseline_mae": 3.34,
+        "beats_best_baseline": true
+      },
+      "summary": {
+        "name": "Water Supply, Sewerage and Waste Management",
+        "holdout_points": 4,
+        "holdout_inside_interval": 2,
+        "last_actual_date": "2026-10-01",
+        "last_actual_value": 104.5,
+        "latest_label": "Oct 2026",
+        "latest_yoy_pct": 0.29,
+        "forecast_end_date": "2027-02-01",
+        "forecast_end_label": "Feb 2027",
+        "forecast_end_value": 116.1,
+        "forecast_change_pct": 11.1,
+        "forecast_yoy_pct": 3.75,
+        "mom_volatility_pct": 2.3,
+        "avg_interval_width_pct": 2.73,
+        "beats_best_baseline": true,
+        "best_baseline": "seasonal naive",
+        "holdout_mape": 1.25
+      }
+    },
+    {
+      "id": "primary_goods",
+      "name": "Primary Goods",
+      "group": "Use-based",
+      "history": [
+        {
+          "date": "2023-04-01",
+          "value": 102.2,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": null,
+          "imputed": false
+        },
+        {
+          "date": "2023-05-01",
+          "value": 101.4,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -0.78,
+          "imputed": false
+        },
+        {
+          "date": "2023-06-01",
+          "value": 94.5,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -6.8,
+          "imputed": false
+        },
+        {
+          "date": "2023-07-01",
+          "value": 90.8,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -3.92,
+          "imputed": false
+        },
+        {
+          "date": "2023-08-01",
+          "value": 89.6,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -1.32,
+          "imputed": false
+        },
+        {
+          "date": "2023-09-01",
+          "value": 87.3,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -2.57,
+          "imputed": false
+        },
+        {
+          "date": "2023-10-01",
+          "value": 88.7,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 1.6,
+          "imputed": false
+        },
+        {
+          "date": "2023-11-01",
+          "value": 91.4,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 3.04,
+          "imputed": false
+        },
+        {
+          "date": "2023-12-01",
+          "value": 95.8,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 4.81,
+          "imputed": false
+        },
+        {
+          "date": "2024-01-01",
+          "value": 100.8,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 5.22,
+          "imputed": false
+        },
+        {
+          "date": "2024-02-01",
+          "value": 102.1,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 1.29,
+          "imputed": false
+        },
+        {
+          "date": "2024-03-01",
+          "value": 103.8,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 1.67,
+          "imputed": false
+        },
+        {
+          "date": "2024-04-01",
+          "value": 99.6,
+          "yoy_growth_pct": -2.54,
+          "mom_growth_pct": -4.05,
+          "imputed": false
+        },
+        {
+          "date": "2024-05-01",
+          "value": 99.0,
+          "yoy_growth_pct": -2.37,
+          "mom_growth_pct": -0.6,
+          "imputed": false
+        },
+        {
+          "date": "2024-06-01",
+          "value": 94.1,
+          "yoy_growth_pct": -0.42,
+          "mom_growth_pct": -4.95,
+          "imputed": false
+        },
+        {
+          "date": "2024-07-01",
+          "value": 89.7,
+          "yoy_growth_pct": -1.21,
+          "mom_growth_pct": -4.68,
+          "imputed": false
+        },
+        {
+          "date": "2024-08-01",
+          "value": 87.2,
+          "yoy_growth_pct": -2.68,
+          "mom_growth_pct": -2.79,
+          "imputed": false
+        },
+        {
+          "date": "2024-09-01",
+          "value": 86.7,
+          "yoy_growth_pct": -0.69,
+          "mom_growth_pct": -0.57,
+          "imputed": false
+        },
+        {
+          "date": "2024-10-01",
+          "value": 89.1,
+          "yoy_growth_pct": 0.45,
+          "mom_growth_pct": 2.77,
+          "imputed": false
+        },
+        {
+          "date": "2024-11-01",
+          "value": 89.3,
+          "yoy_growth_pct": -2.3,
+          "mom_growth_pct": 0.22,
+          "imputed": false
+        },
+        {
+          "date": "2024-12-01",
+          "value": 94.7,
+          "yoy_growth_pct": -1.15,
+          "mom_growth_pct": 6.05,
+          "imputed": false
+        },
+        {
+          "date": "2025-01-01",
+          "value": 98.0,
+          "yoy_growth_pct": -2.78,
+          "mom_growth_pct": 3.48,
+          "imputed": false
+        },
+        {
+          "date": "2025-02-01",
+          "value": 101.0,
+          "yoy_growth_pct": -1.08,
+          "mom_growth_pct": 3.06,
+          "imputed": false
+        },
+        {
+          "date": "2025-03-01",
+          "value": 103.5,
+          "yoy_growth_pct": -0.29,
+          "mom_growth_pct": 2.48,
+          "imputed": false
+        },
+        {
+          "date": "2025-04-01",
+          "value": 101.8,
+          "yoy_growth_pct": 2.21,
+          "mom_growth_pct": -1.64,
+          "imputed": false
+        },
+        {
+          "date": "2025-05-01",
+          "value": 99.8,
+          "yoy_growth_pct": 0.81,
+          "mom_growth_pct": -1.96,
+          "imputed": false
+        },
+        {
+          "date": "2025-06-01",
+          "value": 94.2,
+          "yoy_growth_pct": 0.11,
+          "mom_growth_pct": -5.61,
+          "imputed": false
+        },
+        {
+          "date": "2025-07-01",
+          "value": 89.6,
+          "yoy_growth_pct": -0.11,
+          "mom_growth_pct": -4.88,
+          "imputed": false
+        },
+        {
+          "date": "2025-08-01",
+          "value": 87.2,
+          "yoy_growth_pct": 0.0,
+          "mom_growth_pct": -2.68,
+          "imputed": false
+        },
+        {
+          "date": "2025-09-01",
+          "value": 86.6,
+          "yoy_growth_pct": -0.12,
+          "mom_growth_pct": -0.69,
+          "imputed": false
+        },
+        {
+          "date": "2025-10-01",
+          "value": 87.5,
+          "yoy_growth_pct": -1.8,
+          "mom_growth_pct": 1.04,
+          "imputed": false
+        },
+        {
+          "date": "2025-11-01",
+          "value": 88.9,
+          "yoy_growth_pct": -0.45,
+          "mom_growth_pct": 1.6,
+          "imputed": false
+        },
+        {
+          "date": "2025-12-01",
+          "value": 94.1,
+          "yoy_growth_pct": -0.63,
+          "mom_growth_pct": 5.85,
+          "imputed": false
+        },
+        {
+          "date": "2026-01-01",
+          "value": 98.1,
+          "yoy_growth_pct": 0.1,
+          "mom_growth_pct": 4.25,
+          "imputed": false
+        },
+        {
+          "date": "2026-02-01",
+          "value": 103.5,
+          "yoy_growth_pct": 2.48,
+          "mom_growth_pct": 5.5,
+          "imputed": false
+        },
+        {
+          "date": "2026-03-01",
+          "value": 103.8,
+          "yoy_growth_pct": 0.29,
+          "mom_growth_pct": 0.29,
+          "imputed": false
+        },
+        {
+          "date": "2026-04-01",
+          "value": 99.6,
+          "yoy_growth_pct": -2.16,
+          "mom_growth_pct": -4.05,
+          "imputed": false
+        },
+        {
+          "date": "2026-05-01",
+          "value": 97.3,
+          "yoy_growth_pct": -2.51,
+          "mom_growth_pct": -2.31,
+          "imputed": false
+        },
+        {
+          "date": "2026-06-01",
+          "value": 92.0,
+          "yoy_growth_pct": -2.34,
+          "mom_growth_pct": -5.45,
+          "imputed": false
+        },
+        {
+          "date": "2026-07-01",
+          "value": 89.0,
+          "yoy_growth_pct": -0.67,
+          "mom_growth_pct": -3.26,
+          "imputed": false
+        },
+        {
+          "date": "2026-08-01",
+          "value": 87.1,
+          "yoy_growth_pct": -0.11,
+          "mom_growth_pct": -2.13,
+          "imputed": false
+        },
+        {
+          "date": "2026-09-01",
+          "value": 87.0,
+          "yoy_growth_pct": 0.46,
+          "mom_growth_pct": -0.11,
+          "imputed": false
+        },
+        {
+          "date": "2026-10-01",
+          "value": 85.8,
+          "yoy_growth_pct": -1.94,
+          "mom_growth_pct": -1.38,
+          "imputed": false
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2026-11-01",
+          "yhat": 88.44,
+          "yhat_lower": 87.55,
+          "yhat_upper": 89.42
+        },
+        {
+          "date": "2026-12-01",
+          "yhat": 93.73,
+          "yhat_lower": 92.77,
+          "yhat_upper": 94.63
+        },
+        {
+          "date": "2027-01-01",
+          "yhat": 97.56,
+          "yhat_lower": 96.67,
+          "yhat_upper": 98.55
+        },
+        {
+          "date": "2027-02-01",
+          "yhat": 101.09,
+          "yhat_lower": 100.13,
+          "yhat_upper": 102.04
+        }
+      ],
+      "backtest": [
+        {
+          "date": "2026-07-01",
+          "actual": 89.0,
+          "predicted": 88.52,
+          "lower": 87.62,
+          "upper": 89.47
+        },
+        {
+          "date": "2026-08-01",
+          "actual": 87.1,
+          "predicted": 86.63,
+          "lower": 85.69,
+          "upper": 87.53
+        },
+        {
+          "date": "2026-09-01",
+          "actual": 87.0,
+          "predicted": 85.32,
+          "lower": 84.42,
+          "upper": 86.17
+        },
+        {
+          "date": "2026-10-01",
+          "actual": 85.8,
+          "predicted": 87.06,
+          "lower": 86.14,
+          "upper": 87.99
+        }
+      ],
+      "metrics": {
+        "test_start": "2026-07-01",
+        "test_end": "2026-10-01",
+        "holdout_mae": 0.97,
+        "holdout_rmse": 1.1,
+        "holdout_mape": 1.12,
+        "holdout_interval_coverage_pct": 50.0,
+        "cv_mae": 1.11,
+        "cv_mape": 1.18,
+        "cv_folds": 3,
+        "cv_naive_mae": 6.3,
+        "cv_seasonal_naive_mae": 1.13,
+        "best_baseline": "seasonal naive",
+        "best_baseline_mae": 1.13,
+        "beats_best_baseline": true
+      },
+      "summary": {
+        "name": "Primary Goods",
+        "holdout_points": 4,
+        "holdout_inside_interval": 2,
+        "last_actual_date": "2026-10-01",
+        "last_actual_value": 85.8,
+        "latest_label": "Oct 2026",
+        "latest_yoy_pct": -1.94,
+        "forecast_end_date": "2027-02-01",
+        "forecast_end_label": "Feb 2027",
+        "forecast_end_value": 101.09,
+        "forecast_change_pct": 17.82,
+        "forecast_yoy_pct": -2.33,
+        "mom_volatility_pct": 3.49,
+        "avg_interval_width_pct": 1.98,
+        "beats_best_baseline": true,
+        "best_baseline": "seasonal naive",
+        "holdout_mape": 1.12
+      }
+    },
+    {
+      "id": "capital_goods",
+      "name": "Capital Goods",
+      "group": "Use-based",
+      "history": [
+        {
+          "date": "2023-04-01",
+          "value": 108.6,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": null,
+          "imputed": false
+        },
+        {
+          "date": "2023-05-01",
+          "value": 105.8,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -2.58,
+          "imputed": false
+        },
+        {
+          "date": "2023-06-01",
+          "value": 104.6,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -1.13,
+          "imputed": false
+        },
+        {
+          "date": "2023-07-01",
+          "value": 98.2,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -6.12,
+          "imputed": false
+        },
+        {
+          "date": "2023-08-01",
+          "value": 96.8,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -1.43,
+          "imputed": false
+        },
+        {
+          "date": "2023-09-01",
+          "value": 103.7,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 7.13,
+          "imputed": false
+        },
+        {
+          "date": "2023-10-01",
+          "value": 97.2,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -6.27,
+          "imputed": false
+        },
+        {
+          "date": "2023-11-01",
+          "value": 99.7,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 2.57,
+          "imputed": false
+        },
+        {
+          "date": "2023-12-01",
+          "value": 108.9,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 9.23,
+          "imputed": false
+        },
+        {
+          "date": "2024-01-01",
+          "value": 114.0,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 4.68,
+          "imputed": false
+        },
+        {
+          "date": "2024-02-01",
+          "value": 107.4,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -5.79,
+          "imputed": false
+        },
+        {
+          "date": "2024-03-01",
+          "value": 109.9,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 2.33,
+          "imputed": false
+        },
+        {
+          "date": "2024-04-01",
+          "value": 110.7,
+          "yoy_growth_pct": 1.93,
+          "mom_growth_pct": 0.73,
+          "imputed": false
+        },
+        {
+          "date": "2024-05-01",
+          "value": 111.6,
+          "yoy_growth_pct": 5.48,
+          "mom_growth_pct": 0.81,
+          "imputed": false
+        },
+        {
+          "date": "2024-06-01",
+          "value": 103.0,
+          "yoy_growth_pct": -1.53,
+          "mom_growth_pct": -7.71,
+          "imputed": false
+        },
+        {
+          "date": "2024-07-01",
+          "value": 101.7,
+          "yoy_growth_pct": 3.56,
+          "mom_growth_pct": -1.26,
+          "imputed": false
+        },
+        {
+          "date": "2024-08-01",
+          "value": 101.8,
+          "yoy_growth_pct": 5.17,
+          "mom_growth_pct": 0.1,
+          "imputed": false
+        },
+        {
+          "date": "2024-09-01",
+          "value": 100.4,
+          "yoy_growth_pct": -3.18,
+          "mom_growth_pct": -1.38,
+          "imputed": false
+        },
+        {
+          "date": "2024-10-01",
+          "value": 99.4,
+          "yoy_growth_pct": 2.26,
+          "mom_growth_pct": -1.0,
+          "imputed": false
+        },
+        {
+          "date": "2024-11-01",
+          "value": 102.1,
+          "yoy_growth_pct": 2.41,
+          "mom_growth_pct": 2.72,
+          "imputed": false
+        },
+        {
+          "date": "2024-12-01",
+          "value": 102.3,
+          "yoy_growth_pct": -6.06,
+          "mom_growth_pct": 0.2,
+          "imputed": false
+        },
+        {
+          "date": "2025-01-01",
+          "value": 107.6,
+          "yoy_growth_pct": -5.61,
+          "mom_growth_pct": 5.18,
+          "imputed": false
+        },
+        {
+          "date": "2025-02-01",
+          "value": 109.7,
+          "yoy_growth_pct": 2.14,
+          "mom_growth_pct": 1.95,
+          "imputed": false
+        },
+        {
+          "date": "2025-03-01",
+          "value": 111.5,
+          "yoy_growth_pct": 1.46,
+          "mom_growth_pct": 1.64,
+          "imputed": false
+        },
+        {
+          "date": "2025-04-01",
+          "value": 109.1,
+          "yoy_growth_pct": -1.45,
+          "mom_growth_pct": -2.15,
+          "imputed": false
+        },
+        {
+          "date": "2025-05-01",
+          "value": 109.2,
+          "yoy_growth_pct": -2.15,
+          "mom_growth_pct": 0.09,
+          "imputed": false
+        },
+        {
+          "date": "2025-06-01",
+          "value": 107.5,
+          "yoy_growth_pct": 4.37,
+          "mom_growth_pct": -1.56,
+          "imputed": false
+        },
+        {
+          "date": "2025-07-01",
+          "value": 102.9,
+          "yoy_growth_pct": 1.18,
+          "mom_growth_pct": -4.28,
+          "imputed": false
+        },
+        {
+          "date": "2025-08-01",
+          "value": 101.2,
+          "yoy_growth_pct": -0.59,
+          "mom_growth_pct": -1.65,
+          "imputed": false
+        },
+        {
+          "date": "2025-09-01",
+          "value": 99.9,
+          "yoy_growth_pct": -0.5,
+          "mom_growth_pct": -1.28,
+          "imputed": false
+        },
+        {
+          "date": "2025-10-01",
+          "value": 100.5,
+          "yoy_growth_pct": 1.11,
+          "mom_growth_pct": 0.6,
+          "imputed": false
+        },
+        {
+          "date": "2025-11-01",
+          "value": 101.1,
+          "yoy_growth_pct": -0.98,
+          "mom_growth_pct": 0.6,
+          "imputed": false
+        },
+        {
+          "date": "2025-12-01",
+          "value": 106.2,
+          "yoy_growth_pct": 3.81,
+          "mom_growth_pct": 5.04,
+          "imputed": false
+        },
+        {
+          "date": "2026-01-01",
+          "value": 108.2,
+          "yoy_growth_pct": 0.56,
+          "mom_growth_pct": 1.88,
+          "imputed": false
+        },
+        {
+          "date": "2026-02-01",
+          "value": 115.0,
+          "yoy_growth_pct": 4.83,
+          "mom_growth_pct": 6.28,
+          "imputed": false
+        },
+        {
+          "date": "2026-03-01",
+          "value": 114.7,
+          "yoy_growth_pct": 2.87,
+          "mom_growth_pct": -0.26,
+          "imputed": false
+        },
+        {
+          "date": "2026-04-01",
+          "value": 111.4,
+          "yoy_growth_pct": 2.11,
+          "mom_growth_pct": -2.88,
+          "imputed": false
+        },
+        {
+          "date": "2026-05-01",
+          "value": 106.9,
+          "yoy_growth_pct": -2.11,
+          "mom_growth_pct": -4.04,
+          "imputed": false
+        },
+        {
+          "date": "2026-06-01",
+          "value": 103.3,
+          "yoy_growth_pct": -3.91,
+          "mom_growth_pct": -3.37,
+          "imputed": false
+        },
+        {
+          "date": "2026-07-01",
+          "value": 105.4,
+          "yoy_growth_pct": 2.43,
+          "mom_growth_pct": 2.03,
+          "imputed": false
+        },
+        {
+          "date": "2026-08-01",
+          "value": 101.3,
+          "yoy_growth_pct": 0.1,
+          "mom_growth_pct": -3.89,
+          "imputed": false
+        },
+        {
+          "date": "2026-09-01",
+          "value": 101.1,
+          "yoy_growth_pct": 1.2,
+          "mom_growth_pct": -0.2,
+          "imputed": false
+        },
+        {
+          "date": "2026-10-01",
+          "value": 97.1,
+          "yoy_growth_pct": -3.38,
+          "mom_growth_pct": -3.96,
+          "imputed": false
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2026-11-01",
+          "yhat": 101.54,
+          "yhat_lower": 99.0,
+          "yhat_upper": 104.33
+        },
+        {
+          "date": "2026-12-01",
+          "yhat": 107.25,
+          "yhat_lower": 104.52,
+          "yhat_upper": 109.78
+        },
+        {
+          "date": "2027-01-01",
+          "yhat": 110.44,
+          "yhat_lower": 107.95,
+          "yhat_upper": 113.26
+        },
+        {
+          "date": "2027-02-01",
+          "yhat": 112.15,
+          "yhat_lower": 109.43,
+          "yhat_upper": 114.88
+        }
+      ],
+      "backtest": [
+        {
+          "date": "2026-07-01",
+          "actual": 105.4,
+          "predicted": 101.69,
+          "lower": 99.03,
+          "upper": 104.46
+        },
+        {
+          "date": "2026-08-01",
+          "actual": 101.3,
+          "predicted": 101.32,
+          "lower": 98.57,
+          "upper": 103.99
+        },
+        {
+          "date": "2026-09-01",
+          "actual": 101.1,
+          "predicted": 102.11,
+          "lower": 99.5,
+          "upper": 104.64
+        },
+        {
+          "date": "2026-10-01",
+          "actual": 97.1,
+          "predicted": 100.37,
+          "lower": 97.68,
+          "upper": 103.09
+        }
+      ],
+      "metrics": {
+        "test_start": "2026-07-01",
+        "test_end": "2026-10-01",
+        "holdout_mae": 2.0,
+        "holdout_rmse": 2.53,
+        "holdout_mape": 1.98,
+        "holdout_interval_coverage_pct": 50.0,
+        "cv_mae": 2.23,
+        "cv_mape": 2.08,
+        "cv_folds": 3,
+        "cv_naive_mae": 5.39,
+        "cv_seasonal_naive_mae": 2.5,
+        "best_baseline": "seasonal naive",
+        "best_baseline_mae": 2.5,
+        "beats_best_baseline": true
+      },
+      "summary": {
+        "name": "Capital Goods",
+        "holdout_points": 4,
+        "holdout_inside_interval": 2,
+        "last_actual_date": "2026-10-01",
+        "last_actual_value": 97.1,
+        "latest_label": "Oct 2026",
+        "latest_yoy_pct": -3.38,
+        "forecast_end_date": "2027-02-01",
+        "forecast_end_label": "Feb 2027",
+        "forecast_end_value": 112.15,
+        "forecast_change_pct": 15.5,
+        "forecast_yoy_pct": -2.48,
+        "mom_volatility_pct": 3.71,
+        "avg_interval_width_pct": 4.96,
+        "beats_best_baseline": true,
+        "best_baseline": "seasonal naive",
+        "holdout_mape": 1.98
+      }
+    },
+    {
+      "id": "intermediate_goods",
+      "name": "Intermediate Goods",
+      "group": "Use-based",
+      "history": [
+        {
+          "date": "2023-04-01",
+          "value": 113.8,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": null,
+          "imputed": false
+        },
+        {
+          "date": "2023-05-01",
+          "value": 110.6,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -2.81,
+          "imputed": false
+        },
+        {
+          "date": "2023-06-01",
+          "value": 105.8,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -4.34,
+          "imputed": false
+        },
+        {
+          "date": "2023-07-01",
+          "value": 102.4,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -3.21,
+          "imputed": false
+        },
+        {
+          "date": "2023-08-01",
+          "value": 99.3,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -3.03,
+          "imputed": false
+        },
+        {
+          "date": "2023-09-01",
+          "value": 99.7,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 0.4,
+          "imputed": false
+        },
+        {
+          "date": "2023-10-01",
+          "value": 104.8,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 5.12,
+          "imputed": false
+        },
+        {
+          "date": "2023-11-01",
+          "value": 98.2,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -6.3,
+          "imputed": false
+        },
+        {
+          "date": "2023-12-01",
+          "value": 109.1,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 11.1,
+          "imputed": false
+        },
+        {
+          "date": "2024-01-01",
+          "value": 115.1,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 5.5,
+          "imputed": false
+        },
+        {
+          "date": "2024-02-01",
+          "value": 119.2,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 3.56,
+          "imputed": false
+        },
+        {
+          "date": "2024-03-01",
+          "value": 119.2,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 0.0,
+          "imputed": false
+        },
+        {
+          "date": "2024-04-01",
+          "value": 115.0,
+          "yoy_growth_pct": 1.05,
+          "mom_growth_pct": -3.52,
+          "imputed": false
+        },
+        {
+          "date": "2024-05-01",
+          "value": 117.6,
+          "yoy_growth_pct": 6.33,
+          "mom_growth_pct": 2.26,
+          "imputed": false
+        },
+        {
+          "date": "2024-06-01",
+          "value": 117.3,
+          "yoy_growth_pct": 10.87,
+          "mom_growth_pct": -0.26,
+          "imputed": false
+        },
+        {
+          "date": "2024-07-01",
+          "value": 105.0,
+          "yoy_growth_pct": 2.54,
+          "mom_growth_pct": -10.49,
+          "imputed": false
+        },
+        {
+          "date": "2024-08-01",
+          "value": 108.5,
+          "yoy_growth_pct": 9.26,
+          "mom_growth_pct": 3.33,
+          "imputed": false
+        },
+        {
+          "date": "2024-09-01",
+          "value": 104.8,
+          "yoy_growth_pct": 5.12,
+          "mom_growth_pct": -3.41,
+          "imputed": false
+        },
+        {
+          "date": "2024-10-01",
+          "value": 107.2,
+          "yoy_growth_pct": 2.29,
+          "mom_growth_pct": 2.29,
+          "imputed": false
+        },
+        {
+          "date": "2024-11-01",
+          "value": 108.4,
+          "yoy_growth_pct": 10.39,
+          "mom_growth_pct": 1.12,
+          "imputed": false
+        },
+        {
+          "date": "2024-12-01",
+          "value": 115.2,
+          "yoy_growth_pct": 5.59,
+          "mom_growth_pct": 6.27,
+          "imputed": false
+        },
+        {
+          "date": "2025-01-01",
+          "value": 124.3,
+          "yoy_growth_pct": 7.99,
+          "mom_growth_pct": 7.9,
+          "imputed": false
+        },
+        {
+          "date": "2025-02-01",
+          "value": 126.3,
+          "yoy_growth_pct": 5.96,
+          "mom_growth_pct": 1.61,
+          "imputed": false
+        },
+        {
+          "date": "2025-03-01",
+          "value": 130.9,
+          "yoy_growth_pct": 9.82,
+          "mom_growth_pct": 3.64,
+          "imputed": false
+        },
+        {
+          "date": "2025-04-01",
+          "value": 128.8,
+          "yoy_growth_pct": 12.0,
+          "mom_growth_pct": -1.6,
+          "imputed": false
+        },
+        {
+          "date": "2025-05-01",
+          "value": 124.2,
+          "yoy_growth_pct": 5.61,
+          "mom_growth_pct": -3.57,
+          "imputed": false
+        },
+        {
+          "date": "2025-06-01",
+          "value": 123.7,
+          "yoy_growth_pct": 5.46,
+          "mom_growth_pct": -0.4,
+          "imputed": false
+        },
+        {
+          "date": "2025-07-01",
+          "value": 116.4,
+          "yoy_growth_pct": 10.86,
+          "mom_growth_pct": -5.9,
+          "imputed": false
+        },
+        {
+          "date": "2025-08-01",
+          "value": 114.7,
+          "yoy_growth_pct": 5.71,
+          "mom_growth_pct": -1.46,
+          "imputed": false
+        },
+        {
+          "date": "2025-09-01",
+          "value": 111.2,
+          "yoy_growth_pct": 6.11,
+          "mom_growth_pct": -3.05,
+          "imputed": false
+        },
+        {
+          "date": "2025-10-01",
+          "value": 113.8,
+          "yoy_growth_pct": 6.16,
+          "mom_growth_pct": 2.34,
+          "imputed": false
+        },
+        {
+          "date": "2025-11-01",
+          "value": 115.6,
+          "yoy_growth_pct": 6.64,
+          "mom_growth_pct": 1.58,
+          "imputed": false
+        },
+        {
+          "date": "2025-12-01",
+          "value": 124.9,
+          "yoy_growth_pct": 8.42,
+          "mom_growth_pct": 8.04,
+          "imputed": false
+        },
+        {
+          "date": "2026-01-01",
+          "value": 124.3,
+          "yoy_growth_pct": 0.0,
+          "mom_growth_pct": -0.48,
+          "imputed": false
+        },
+        {
+          "date": "2026-02-01",
+          "value": 133.1,
+          "yoy_growth_pct": 5.38,
+          "mom_growth_pct": 7.08,
+          "imputed": false
+        },
+        {
+          "date": "2026-03-01",
+          "value": 132.3,
+          "yoy_growth_pct": 1.07,
+          "mom_growth_pct": -0.6,
+          "imputed": false
+        },
+        {
+          "date": "2026-04-01",
+          "value": 135.1,
+          "yoy_growth_pct": 4.89,
+          "mom_growth_pct": 2.12,
+          "imputed": false
+        },
+        {
+          "date": "2026-05-01",
+          "value": 131.3,
+          "yoy_growth_pct": 5.72,
+          "mom_growth_pct": -2.81,
+          "imputed": false
+        },
+        {
+          "date": "2026-06-01",
+          "value": 130.2,
+          "yoy_growth_pct": 5.25,
+          "mom_growth_pct": -0.84,
+          "imputed": false
+        },
+        {
+          "date": "2026-07-01",
+          "value": 123.5,
+          "yoy_growth_pct": 6.1,
+          "mom_growth_pct": -5.15,
+          "imputed": false
+        },
+        {
+          "date": "2026-08-01",
+          "value": 114.9,
+          "yoy_growth_pct": 0.17,
+          "mom_growth_pct": -6.96,
+          "imputed": false
+        },
+        {
+          "date": "2026-09-01",
+          "value": 118.1,
+          "yoy_growth_pct": 6.21,
+          "mom_growth_pct": 2.79,
+          "imputed": false
+        },
+        {
+          "date": "2026-10-01",
+          "value": 117.0,
+          "yoy_growth_pct": 2.81,
+          "mom_growth_pct": -0.93,
+          "imputed": false
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2026-11-01",
+          "yhat": 120.22,
+          "yhat_lower": 117.69,
+          "yhat_upper": 123.0
+        },
+        {
+          "date": "2026-12-01",
+          "yhat": 127.57,
+          "yhat_lower": 124.85,
+          "yhat_upper": 130.1
+        },
+        {
+          "date": "2027-01-01",
+          "yhat": 133.85,
+          "yhat_lower": 131.35,
+          "yhat_upper": 136.67
+        },
+        {
+          "date": "2027-02-01",
+          "yhat": 137.1,
+          "yhat_lower": 134.4,
+          "yhat_upper": 139.82
+        }
+      ],
+      "backtest": [
+        {
+          "date": "2026-07-01",
+          "actual": 123.5,
+          "predicted": 122.9,
+          "lower": 120.28,
+          "upper": 125.63
+        },
+        {
+          "date": "2026-08-01",
+          "actual": 114.9,
+          "predicted": 120.58,
+          "lower": 117.87,
+          "upper": 123.21
+        },
+        {
+          "date": "2026-09-01",
+          "actual": 118.1,
+          "predicted": 120.19,
+          "lower": 117.62,
+          "upper": 122.68
+        },
+        {
+          "date": "2026-10-01",
+          "actual": 117.0,
+          "predicted": 121.61,
+          "lower": 118.96,
+          "upper": 124.29
+        }
+      ],
+      "metrics": {
+        "test_start": "2026-07-01",
+        "test_end": "2026-10-01",
+        "holdout_mae": 3.25,
+        "holdout_rmse": 3.82,
+        "holdout_mape": 2.79,
+        "holdout_interval_coverage_pct": 50.0,
+        "cv_mae": 2.69,
+        "cv_mape": 2.19,
+        "cv_folds": 3,
+        "cv_naive_mae": 8.12,
+        "cv_seasonal_naive_mae": 5.2,
+        "best_baseline": "seasonal naive",
+        "best_baseline_mae": 5.2,
+        "beats_best_baseline": true
+      },
+      "summary": {
+        "name": "Intermediate Goods",
+        "holdout_points": 4,
+        "holdout_inside_interval": 2,
+        "last_actual_date": "2026-10-01",
+        "last_actual_value": 117.0,
+        "latest_label": "Oct 2026",
+        "latest_yoy_pct": 2.81,
+        "forecast_end_date": "2027-02-01",
+        "forecast_end_label": "Feb 2027",
+        "forecast_end_value": 137.1,
+        "forecast_change_pct": 17.18,
+        "forecast_yoy_pct": 3.01,
+        "mom_volatility_pct": 4.51,
+        "avg_interval_width_pct": 4.12,
+        "beats_best_baseline": true,
+        "best_baseline": "seasonal naive",
+        "holdout_mape": 2.79
+      }
+    },
+    {
+      "id": "infra_construction",
+      "name": "Infrastructure and Construction Goods",
+      "group": "Use-based",
+      "history": [
+        {
+          "date": "2023-04-01",
+          "value": 108.7,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": null,
+          "imputed": false
+        },
+        {
+          "date": "2023-05-01",
+          "value": 108.9,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 0.18,
+          "imputed": false
+        },
+        {
+          "date": "2023-06-01",
+          "value": 102.3,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -6.06,
+          "imputed": false
+        },
+        {
+          "date": "2023-07-01",
+          "value": 100.2,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -2.05,
+          "imputed": false
+        },
+        {
+          "date": "2023-08-01",
+          "value": 100.3,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 0.1,
+          "imputed": false
+        },
+        {
+          "date": "2023-09-01",
+          "value": 101.8,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 1.5,
+          "imputed": false
+        },
+        {
+          "date": "2023-10-01",
+          "value": 101.7,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -0.1,
+          "imputed": false
+        },
+        {
+          "date": "2023-11-01",
+          "value": 97.3,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -4.33,
+          "imputed": false
+        },
+        {
+          "date": "2023-12-01",
+          "value": 108.0,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 11.0,
+          "imputed": false
+        },
+        {
+          "date": "2024-01-01",
+          "value": 111.4,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 3.15,
+          "imputed": false
+        },
+        {
+          "date": "2024-02-01",
+          "value": 115.3,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 3.5,
+          "imputed": false
+        },
+        {
+          "date": "2024-03-01",
+          "value": 119.7,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 3.82,
+          "imputed": false
+        },
+        {
+          "date": "2024-04-01",
+          "value": 109.6,
+          "yoy_growth_pct": 0.83,
+          "mom_growth_pct": -8.44,
+          "imputed": false
+        },
+        {
+          "date": "2024-05-01",
+          "value": 110.9,
+          "yoy_growth_pct": 1.84,
+          "mom_growth_pct": 1.19,
+          "imputed": false
+        },
+        {
+          "date": "2024-06-01",
+          "value": 110.5,
+          "yoy_growth_pct": 8.02,
+          "mom_growth_pct": -0.36,
+          "imputed": false
+        },
+        {
+          "date": "2024-07-01",
+          "value": 101.5,
+          "yoy_growth_pct": 1.3,
+          "mom_growth_pct": -8.14,
+          "imputed": false
+        },
+        {
+          "date": "2024-08-01",
+          "value": 106.8,
+          "yoy_growth_pct": 6.48,
+          "mom_growth_pct": 5.22,
+          "imputed": false
+        },
+        {
+          "date": "2024-09-01",
+          "value": 103.3,
+          "yoy_growth_pct": 1.47,
+          "mom_growth_pct": -3.28,
+          "imputed": false
+        },
+        {
+          "date": "2024-10-01",
+          "value": 105.8,
+          "yoy_growth_pct": 4.03,
+          "mom_growth_pct": 2.42,
+          "imputed": false
+        },
+        {
+          "date": "2024-11-01",
+          "value": 105.2,
+          "yoy_growth_pct": 8.12,
+          "mom_growth_pct": -0.57,
+          "imputed": false
+        },
+        {
+          "date": "2024-12-01",
+          "value": 112.8,
+          "yoy_growth_pct": 4.44,
+          "mom_growth_pct": 7.22,
+          "imputed": false
+        },
+        {
+          "date": "2025-01-01",
+          "value": 117.5,
+          "yoy_growth_pct": 5.48,
+          "mom_growth_pct": 4.17,
+          "imputed": false
+        },
+        {
+          "date": "2025-02-01",
+          "value": 118.4,
+          "yoy_growth_pct": 2.69,
+          "mom_growth_pct": 0.77,
+          "imputed": false
+        },
+        {
+          "date": "2025-03-01",
+          "value": 119.7,
+          "yoy_growth_pct": 0.0,
+          "mom_growth_pct": 1.1,
+          "imputed": false
+        },
+        {
+          "date": "2025-04-01",
+          "value": 119.1,
+          "yoy_growth_pct": 8.67,
+          "mom_growth_pct": -0.5,
+          "imputed": false
+        },
+        {
+          "date": "2025-05-01",
+          "value": 113.7,
+          "yoy_growth_pct": 2.52,
+          "mom_growth_pct": -4.53,
+          "imputed": false
+        },
+        {
+          "date": "2025-06-01",
+          "value": 112.1,
+          "yoy_growth_pct": 1.45,
+          "mom_growth_pct": -1.41,
+          "imputed": false
+        },
+        {
+          "date": "2025-07-01",
+          "value": 108.7,
+          "yoy_growth_pct": 7.09,
+          "mom_growth_pct": -3.03,
+          "imputed": false
+        },
+        {
+          "date": "2025-08-01",
+          "value": 107.6,
+          "yoy_growth_pct": 0.75,
+          "mom_growth_pct": -1.01,
+          "imputed": false
+        },
+        {
+          "date": "2025-09-01",
+          "value": 108.4,
+          "yoy_growth_pct": 4.94,
+          "mom_growth_pct": 0.74,
+          "imputed": false
+        },
+        {
+          "date": "2025-10-01",
+          "value": 104.5,
+          "yoy_growth_pct": -1.23,
+          "mom_growth_pct": -3.6,
+          "imputed": false
+        },
+        {
+          "date": "2025-11-01",
+          "value": 109.9,
+          "yoy_growth_pct": 4.47,
+          "mom_growth_pct": 5.17,
+          "imputed": false
+        },
+        {
+          "date": "2025-12-01",
+          "value": 118.0,
+          "yoy_growth_pct": 4.61,
+          "mom_growth_pct": 7.37,
+          "imputed": false
+        },
+        {
+          "date": "2026-01-01",
+          "value": 116.4,
+          "yoy_growth_pct": -0.94,
+          "mom_growth_pct": -1.36,
+          "imputed": false
+        },
+        {
+          "date": "2026-02-01",
+          "value": 119.2,
+          "yoy_growth_pct": 0.68,
+          "mom_growth_pct": 2.41,
+          "imputed": false
+        },
+        {
+          "date": "2026-03-01",
+          "value": 123.1,
+          "yoy_growth_pct": 2.84,
+          "mom_growth_pct": 3.27,
+          "imputed": false
+        },
+        {
+          "date": "2026-04-01",
+          "value": 124.1,
+          "yoy_growth_pct": 4.2,
+          "mom_growth_pct": 0.81,
+          "imputed": false
+        },
+        {
+          "date": "2026-05-01",
+          "value": 119.5,
+          "yoy_growth_pct": 5.1,
+          "mom_growth_pct": -3.71,
+          "imputed": false
+        },
+        {
+          "date": "2026-06-01",
+          "value": 119.4,
+          "yoy_growth_pct": 6.51,
+          "mom_growth_pct": -0.08,
+          "imputed": false
+        },
+        {
+          "date": "2026-07-01",
+          "value": 114.8,
+          "yoy_growth_pct": 5.61,
+          "mom_growth_pct": -3.85,
+          "imputed": false
+        },
+        {
+          "date": "2026-08-01",
+          "value": 112.3,
+          "yoy_growth_pct": 4.37,
+          "mom_growth_pct": -2.18,
+          "imputed": false
+        },
+        {
+          "date": "2026-09-01",
+          "value": 110.9,
+          "yoy_growth_pct": 2.31,
+          "mom_growth_pct": -1.25,
+          "imputed": false
+        },
+        {
+          "date": "2026-10-01",
+          "value": 116.7,
+          "yoy_growth_pct": 11.67,
+          "mom_growth_pct": 5.23,
+          "imputed": false
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2026-11-01",
+          "yhat": 113.77,
+          "yhat_lower": 111.46,
+          "yhat_upper": 116.32
+        },
+        {
+          "date": "2026-12-01",
+          "yhat": 121.75,
+          "yhat_lower": 119.27,
+          "yhat_upper": 124.07
+        },
+        {
+          "date": "2027-01-01",
+          "yhat": 125.02,
+          "yhat_lower": 122.73,
+          "yhat_upper": 127.59
+        },
+        {
+          "date": "2027-02-01",
+          "yhat": 126.61,
+          "yhat_lower": 124.14,
+          "yhat_upper": 129.1
+        }
+      ],
+      "backtest": [
+        {
+          "date": "2026-07-01",
+          "actual": 114.8,
+          "predicted": 111.82,
+          "lower": 109.43,
+          "upper": 114.3
+        },
+        {
+          "date": "2026-08-01",
+          "actual": 112.3,
+          "predicted": 112.48,
+          "lower": 110.02,
+          "upper": 114.87
+        },
+        {
+          "date": "2026-09-01",
+          "actual": 110.9,
+          "predicted": 112.87,
+          "lower": 110.52,
+          "upper": 115.13
+        },
+        {
+          "date": "2026-10-01",
+          "actual": 116.7,
+          "predicted": 111.56,
+          "lower": 109.15,
+          "upper": 113.99
+        }
+      ],
+      "metrics": {
+        "test_start": "2026-07-01",
+        "test_end": "2026-10-01",
+        "holdout_mae": 2.57,
+        "holdout_rmse": 3.13,
+        "holdout_mape": 2.23,
+        "holdout_interval_coverage_pct": 50.0,
+        "cv_mae": 2.93,
+        "cv_mape": 2.49,
+        "cv_folds": 3,
+        "cv_naive_mae": 6.47,
+        "cv_seasonal_naive_mae": 4.9,
+        "best_baseline": "seasonal naive",
+        "best_baseline_mae": 4.9,
+        "beats_best_baseline": true
+      },
+      "summary": {
+        "name": "Infrastructure and Construction Goods",
+        "holdout_points": 4,
+        "holdout_inside_interval": 2,
+        "last_actual_date": "2026-10-01",
+        "last_actual_value": 116.7,
+        "latest_label": "Oct 2026",
+        "latest_yoy_pct": 11.67,
+        "forecast_end_date": "2027-02-01",
+        "forecast_end_label": "Feb 2027",
+        "forecast_end_value": 126.61,
+        "forecast_change_pct": 8.49,
+        "forecast_yoy_pct": 6.22,
+        "mom_volatility_pct": 4.07,
+        "avg_interval_width_pct": 4.0,
+        "beats_best_baseline": true,
+        "best_baseline": "seasonal naive",
+        "holdout_mape": 2.23
+      }
+    },
+    {
+      "id": "consumer_durables",
+      "name": "Consumer Durables",
+      "group": "Use-based",
+      "history": [
+        {
+          "date": "2023-04-01",
+          "value": 107.7,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": null,
+          "imputed": false
+        },
+        {
+          "date": "2023-05-01",
+          "value": 108.2,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 0.46,
+          "imputed": false
+        },
+        {
+          "date": "2023-06-01",
+          "value": 98.4,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -9.06,
+          "imputed": false
+        },
+        {
+          "date": "2023-07-01",
+          "value": 96.1,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -2.34,
+          "imputed": false
+        },
+        {
+          "date": "2023-08-01",
+          "value": 93.0,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -3.23,
+          "imputed": false
+        },
+        {
+          "date": "2023-09-01",
+          "value": 93.9,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 0.97,
+          "imputed": false
+        },
+        {
+          "date": "2023-10-01",
+          "value": 97.6,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 3.94,
+          "imputed": false
+        },
+        {
+          "date": "2023-11-01",
+          "value": 99.9,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 2.36,
+          "imputed": false
+        },
+        {
+          "date": "2023-12-01",
+          "value": 102.4,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 2.5,
+          "imputed": false
+        },
+        {
+          "date": "2024-01-01",
+          "value": 101.5,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -0.88,
+          "imputed": false
+        },
+        {
+          "date": "2024-02-01",
+          "value": 101.6,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 0.1,
+          "imputed": false
+        },
+        {
+          "date": "2024-03-01",
+          "value": 107.8,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 6.1,
+          "imputed": false
+        },
+        {
+          "date": "2024-04-01",
+          "value": 105.7,
+          "yoy_growth_pct": -1.86,
+          "mom_growth_pct": -1.95,
+          "imputed": false
+        },
+        {
+          "date": "2024-05-01",
+          "value": 105.6,
+          "yoy_growth_pct": -2.4,
+          "mom_growth_pct": -0.09,
+          "imputed": false
+        },
+        {
+          "date": "2024-06-01",
+          "value": 103.0,
+          "yoy_growth_pct": 4.67,
+          "mom_growth_pct": -2.46,
+          "imputed": false
+        },
+        {
+          "date": "2024-07-01",
+          "value": 98.6,
+          "yoy_growth_pct": 2.6,
+          "mom_growth_pct": -4.27,
+          "imputed": false
+        },
+        {
+          "date": "2024-08-01",
+          "value": 97.7,
+          "yoy_growth_pct": 5.05,
+          "mom_growth_pct": -0.91,
+          "imputed": false
+        },
+        {
+          "date": "2024-09-01",
+          "value": 95.6,
+          "yoy_growth_pct": 1.81,
+          "mom_growth_pct": -2.15,
+          "imputed": false
+        },
+        {
+          "date": "2024-10-01",
+          "value": 97.1,
+          "yoy_growth_pct": -0.51,
+          "mom_growth_pct": 1.57,
+          "imputed": false
+        },
+        {
+          "date": "2024-11-01",
+          "value": 96.4,
+          "yoy_growth_pct": -3.5,
+          "mom_growth_pct": -0.72,
+          "imputed": false
+        },
+        {
+          "date": "2024-12-01",
+          "value": 100.6,
+          "yoy_growth_pct": -1.76,
+          "mom_growth_pct": 4.36,
+          "imputed": false
+        },
+        {
+          "date": "2025-01-01",
+          "value": 104.5,
+          "yoy_growth_pct": 2.96,
+          "mom_growth_pct": 3.88,
+          "imputed": false
+        },
+        {
+          "date": "2025-02-01",
+          "value": 108.1,
+          "yoy_growth_pct": 6.4,
+          "mom_growth_pct": 3.44,
+          "imputed": false
+        },
+        {
+          "date": "2025-03-01",
+          "value": 106.1,
+          "yoy_growth_pct": -1.58,
+          "mom_growth_pct": -1.85,
+          "imputed": false
+        },
+        {
+          "date": "2025-04-01",
+          "value": 107.3,
+          "yoy_growth_pct": 1.51,
+          "mom_growth_pct": 1.13,
+          "imputed": false
+        },
+        {
+          "date": "2025-05-01",
+          "value": 103.2,
+          "yoy_growth_pct": -2.27,
+          "mom_growth_pct": -3.82,
+          "imputed": false
+        },
+        {
+          "date": "2025-06-01",
+          "value": 100.4,
+          "yoy_growth_pct": -2.52,
+          "mom_growth_pct": -2.71,
+          "imputed": false
+        },
+        {
+          "date": "2025-07-01",
+          "value": 99.5,
+          "yoy_growth_pct": 0.91,
+          "mom_growth_pct": -0.9,
+          "imputed": false
+        },
+        {
+          "date": "2025-08-01",
+          "value": 90.7,
+          "yoy_growth_pct": -7.16,
+          "mom_growth_pct": -8.84,
+          "imputed": false
+        },
+        {
+          "date": "2025-09-01",
+          "value": 91.4,
+          "yoy_growth_pct": -4.39,
+          "mom_growth_pct": 0.77,
+          "imputed": false
+        },
+        {
+          "date": "2025-10-01",
+          "value": 91.7,
+          "yoy_growth_pct": -5.56,
+          "mom_growth_pct": 0.33,
+          "imputed": false
+        },
+        {
+          "date": "2025-11-01",
+          "value": 91.9,
+          "yoy_growth_pct": -4.67,
+          "mom_growth_pct": 0.22,
+          "imputed": false
+        },
+        {
+          "date": "2025-12-01",
+          "value": 98.8,
+          "yoy_growth_pct": -1.79,
+          "mom_growth_pct": 7.51,
+          "imputed": false
+        },
+        {
+          "date": "2026-01-01",
+          "value": 105.1,
+          "yoy_growth_pct": 0.57,
+          "mom_growth_pct": 6.38,
+          "imputed": false
+        },
+        {
+          "date": "2026-02-01",
+          "value": 104.8,
+          "yoy_growth_pct": -3.05,
+          "mom_growth_pct": -0.29,
+          "imputed": false
+        },
+        {
+          "date": "2026-03-01",
+          "value": 106.7,
+          "yoy_growth_pct": 0.57,
+          "mom_growth_pct": 1.81,
+          "imputed": false
+        },
+        {
+          "date": "2026-04-01",
+          "value": 107.9,
+          "yoy_growth_pct": 0.56,
+          "mom_growth_pct": 1.12,
+          "imputed": false
+        },
+        {
+          "date": "2026-05-01",
+          "value": 106.2,
+          "yoy_growth_pct": 2.91,
+          "mom_growth_pct": -1.58,
+          "imputed": false
+        },
+        {
+          "date": "2026-06-01",
+          "value": 99.8,
+          "yoy_growth_pct": -0.6,
+          "mom_growth_pct": -6.03,
+          "imputed": false
+        },
+        {
+          "date": "2026-07-01",
+          "value": 100.0,
+          "yoy_growth_pct": 0.5,
+          "mom_growth_pct": 0.2,
+          "imputed": false
+        },
+        {
+          "date": "2026-08-01",
+          "value": 94.8,
+          "yoy_growth_pct": 4.52,
+          "mom_growth_pct": -5.2,
+          "imputed": false
+        },
+        {
+          "date": "2026-09-01",
+          "value": 91.7,
+          "yoy_growth_pct": 0.33,
+          "mom_growth_pct": -3.27,
+          "imputed": false
+        },
+        {
+          "date": "2026-10-01",
+          "value": 93.1,
+          "yoy_growth_pct": 1.53,
+          "mom_growth_pct": 1.53,
+          "imputed": false
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2026-11-01",
+          "yhat": 94.85,
+          "yhat_lower": 92.49,
+          "yhat_upper": 97.44
+        },
+        {
+          "date": "2026-12-01",
+          "yhat": 99.72,
+          "yhat_lower": 97.2,
+          "yhat_upper": 102.08
+        },
+        {
+          "date": "2027-01-01",
+          "yhat": 102.43,
+          "yhat_lower": 100.11,
+          "yhat_upper": 105.05
+        },
+        {
+          "date": "2027-02-01",
+          "yhat": 104.0,
+          "yhat_lower": 101.47,
+          "yhat_upper": 106.53
+        }
+      ],
+      "backtest": [
+        {
+          "date": "2026-07-01",
+          "actual": 100.0,
+          "predicted": 96.72,
+          "lower": 94.24,
+          "upper": 99.31
+        },
+        {
+          "date": "2026-08-01",
+          "actual": 94.8,
+          "predicted": 92.7,
+          "lower": 90.14,
+          "upper": 95.18
+        },
+        {
+          "date": "2026-09-01",
+          "actual": 91.7,
+          "predicted": 92.21,
+          "lower": 89.78,
+          "upper": 94.55
+        },
+        {
+          "date": "2026-10-01",
+          "actual": 93.1,
+          "predicted": 94.34,
+          "lower": 91.85,
+          "upper": 96.89
+        }
+      ],
+      "metrics": {
+        "test_start": "2026-07-01",
+        "test_end": "2026-10-01",
+        "holdout_mae": 1.78,
+        "holdout_rmse": 2.06,
+        "holdout_mape": 1.85,
+        "holdout_interval_coverage_pct": 75.0,
+        "cv_mae": 2.65,
+        "cv_mape": 2.6,
+        "cv_folds": 3,
+        "cv_naive_mae": 5.43,
+        "cv_seasonal_naive_mae": 1.77,
+        "best_baseline": "seasonal naive",
+        "best_baseline_mae": 1.77,
+        "beats_best_baseline": false
+      },
+      "summary": {
+        "name": "Consumer Durables",
+        "holdout_points": 4,
+        "holdout_inside_interval": 3,
+        "last_actual_date": "2026-10-01",
+        "last_actual_value": 93.1,
+        "latest_label": "Oct 2026",
+        "latest_yoy_pct": 1.53,
+        "forecast_end_date": "2027-02-01",
+        "forecast_end_label": "Feb 2027",
+        "forecast_end_value": 104.0,
+        "forecast_change_pct": 11.71,
+        "forecast_yoy_pct": -0.76,
+        "mom_volatility_pct": 3.6,
+        "avg_interval_width_pct": 4.95,
+        "beats_best_baseline": false,
+        "best_baseline": "seasonal naive",
+        "holdout_mape": 1.85
+      }
+    },
+    {
+      "id": "consumer_non_durables",
+      "name": "Consumer Non-Durables",
+      "group": "Use-based",
+      "history": [
+        {
+          "date": "2023-04-01",
+          "value": 111.2,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": null,
+          "imputed": false
+        },
+        {
+          "date": "2023-05-01",
+          "value": 102.4,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -7.91,
+          "imputed": false
+        },
+        {
+          "date": "2023-06-01",
+          "value": 104.7,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 2.25,
+          "imputed": false
+        },
+        {
+          "date": "2023-07-01",
+          "value": 99.3,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -5.16,
+          "imputed": false
+        },
+        {
+          "date": "2023-08-01",
+          "value": 101.5,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 2.22,
+          "imputed": false
+        },
+        {
+          "date": "2023-09-01",
+          "value": 99.5,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -1.97,
+          "imputed": false
+        },
+        {
+          "date": "2023-10-01",
+          "value": 96.0,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -3.52,
+          "imputed": false
+        },
+        {
+          "date": "2023-11-01",
+          "value": 104.0,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 8.33,
+          "imputed": false
+        },
+        {
+          "date": "2023-12-01",
+          "value": 102.3,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": -1.63,
+          "imputed": false
+        },
+        {
+          "date": "2024-01-01",
+          "value": 104.4,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 2.05,
+          "imputed": false
+        },
+        {
+          "date": "2024-02-01",
+          "value": 104.5,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 0.1,
+          "imputed": false
+        },
+        {
+          "date": "2024-03-01",
+          "value": 106.0,
+          "yoy_growth_pct": null,
+          "mom_growth_pct": 1.44,
+          "imputed": false
+        },
+        {
+          "date": "2024-04-01",
+          "value": 108.1,
+          "yoy_growth_pct": -2.79,
+          "mom_growth_pct": 1.98,
+          "imputed": false
+        },
+        {
+          "date": "2024-05-01",
+          "value": 105.2,
+          "yoy_growth_pct": 2.73,
+          "mom_growth_pct": -2.68,
+          "imputed": false
+        },
+        {
+          "date": "2024-06-01",
+          "value": 104.5,
+          "yoy_growth_pct": -0.19,
+          "mom_growth_pct": -0.67,
+          "imputed": false
+        },
+        {
+          "date": "2024-07-01",
+          "value": 102.6,
+          "yoy_growth_pct": 3.32,
+          "mom_growth_pct": -1.82,
+          "imputed": false
+        },
+        {
+          "date": "2024-08-01",
+          "value": 103.4,
+          "yoy_growth_pct": 1.87,
+          "mom_growth_pct": 0.78,
+          "imputed": false
+        },
+        {
+          "date": "2024-09-01",
+          "value": 99.0,
+          "yoy_growth_pct": -0.5,
+          "mom_growth_pct": -4.26,
+          "imputed": false
+        },
+        {
+          "date": "2024-10-01",
+          "value": 96.8,
+          "yoy_growth_pct": 0.83,
+          "mom_growth_pct": -2.22,
+          "imputed": false
+        },
+        {
+          "date": "2024-11-01",
+          "value": 104.2,
+          "yoy_growth_pct": 0.19,
+          "mom_growth_pct": 7.64,
+          "imputed": false
+        },
+        {
+          "date": "2024-12-01",
+          "value": 102.9,
+          "yoy_growth_pct": 0.59,
+          "mom_growth_pct": -1.25,
+          "imputed": false
+        },
+        {
+          "date": "2025-01-01",
+          "value": 108.2,
+          "yoy_growth_pct": 3.64,
+          "mom_growth_pct": 5.15,
+          "imputed": false
+        },
+        {
+          "date": "2025-02-01",
+          "value": 107.9,
+          "yoy_growth_pct": 3.25,
+          "mom_growth_pct": -0.28,
+          "imputed": false
+        },
+        {
+          "date": "2025-03-01",
+          "value": 107.2,
+          "yoy_growth_pct": 1.13,
+          "mom_growth_pct": -0.65,
+          "imputed": false
+        },
+        {
+          "date": "2025-04-01",
+          "value": 107.8,
+          "yoy_growth_pct": -0.28,
+          "mom_growth_pct": 0.56,
+          "imputed": false
+        },
+        {
+          "date": "2025-05-01",
+          "value": 110.2,
+          "yoy_growth_pct": 4.75,
+          "mom_growth_pct": 2.23,
+          "imputed": false
+        },
+        {
+          "date": "2025-06-01",
+          "value": 108.5,
+          "yoy_growth_pct": 3.83,
+          "mom_growth_pct": -1.54,
+          "imputed": false
+        },
+        {
+          "date": "2025-07-01",
+          "value": 101.8,
+          "yoy_growth_pct": -0.78,
+          "mom_growth_pct": -6.18,
+          "imputed": false
+        },
+        {
+          "date": "2025-08-01",
+          "value": 100.6,
+          "yoy_growth_pct": -2.71,
+          "mom_growth_pct": -1.18,
+          "imputed": false
+        },
+        {
+          "date": "2025-09-01",
+          "value": 102.2,
+          "yoy_growth_pct": 3.23,
+          "mom_growth_pct": 1.59,
+          "imputed": false
+        },
+        {
+          "date": "2025-10-01",
+          "value": 98.2,
+          "yoy_growth_pct": 1.45,
+          "mom_growth_pct": -3.91,
+          "imputed": false
+        },
+        {
+          "date": "2025-11-01",
+          "value": 102.4,
+          "yoy_growth_pct": -1.73,
+          "mom_growth_pct": 4.28,
+          "imputed": false
+        },
+        {
+          "date": "2025-12-01",
+          "value": 103.5,
+          "yoy_growth_pct": 0.58,
+          "mom_growth_pct": 1.07,
+          "imputed": false
+        },
+        {
+          "date": "2026-01-01",
+          "value": 106.3,
+          "yoy_growth_pct": -1.76,
+          "mom_growth_pct": 2.71,
+          "imputed": false
+        },
+        {
+          "date": "2026-02-01",
+          "value": 105.0,
+          "yoy_growth_pct": -2.69,
+          "mom_growth_pct": -1.22,
+          "imputed": false
+        },
+        {
+          "date": "2026-03-01",
+          "value": 103.7,
+          "yoy_growth_pct": -3.26,
+          "mom_growth_pct": -1.24,
+          "imputed": false
+        },
+        {
+          "date": "2026-04-01",
+          "value": 102.0,
+          "yoy_growth_pct": -5.38,
+          "mom_growth_pct": -1.64,
+          "imputed": false
+        },
+        {
+          "date": "2026-05-01",
+          "value": 102.9,
+          "yoy_growth_pct": -6.62,
+          "mom_growth_pct": 0.88,
+          "imputed": false
+        },
+        {
+          "date": "2026-06-01",
+          "value": 102.5,
+          "yoy_growth_pct": -5.53,
+          "mom_growth_pct": -0.39,
+          "imputed": false
+        },
+        {
+          "date": "2026-07-01",
+          "value": 100.9,
+          "yoy_growth_pct": -0.88,
+          "mom_growth_pct": -1.56,
+          "imputed": false
+        },
+        {
+          "date": "2026-08-01",
+          "value": 104.7,
+          "yoy_growth_pct": 4.08,
+          "mom_growth_pct": 3.77,
+          "imputed": false
+        },
+        {
+          "date": "2026-09-01",
+          "value": 102.3,
+          "yoy_growth_pct": 0.1,
+          "mom_growth_pct": -2.29,
+          "imputed": false
+        },
+        {
+          "date": "2026-10-01",
+          "value": 97.9,
+          "yoy_growth_pct": -0.31,
+          "mom_growth_pct": -4.3,
+          "imputed": false
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2026-11-01",
+          "yhat": 102.29,
+          "yhat_lower": 100.13,
+          "yhat_upper": 104.67
+        },
+        {
+          "date": "2026-12-01",
+          "yhat": 101.8,
+          "yhat_lower": 99.48,
+          "yhat_upper": 103.97
+        },
+        {
+          "date": "2027-01-01",
+          "yhat": 104.82,
+          "yhat_lower": 102.69,
+          "yhat_upper": 107.24
+        },
+        {
+          "date": "2027-02-01",
+          "yhat": 104.51,
+          "yhat_lower": 102.2,
+          "yhat_upper": 106.84
+        }
+      ],
+      "backtest": [
+        {
+          "date": "2026-07-01",
+          "actual": 100.9,
+          "predicted": 97.14,
+          "lower": 95.32,
+          "upper": 99.06
+        },
+        {
+          "date": "2026-08-01",
+          "actual": 104.7,
+          "predicted": 97.56,
+          "lower": 95.67,
+          "upper": 99.38
+        },
+        {
+          "date": "2026-09-01",
+          "actual": 102.3,
+          "predicted": 95.31,
+          "lower": 93.5,
+          "upper": 97.02
+        },
+        {
+          "date": "2026-10-01",
+          "actual": 97.9,
+          "predicted": 91.94,
+          "lower": 90.08,
+          "upper": 93.83
+        }
+      ],
+      "metrics": {
+        "test_start": "2026-07-01",
+        "test_end": "2026-10-01",
+        "holdout_mae": 5.96,
+        "holdout_rmse": 6.11,
+        "holdout_mape": 5.86,
+        "holdout_interval_coverage_pct": 0.0,
+        "cv_mae": 4.11,
+        "cv_mape": 4.02,
+        "cv_folds": 3,
+        "cv_naive_mae": 3.49,
+        "cv_seasonal_naive_mae": 2.93,
+        "best_baseline": "seasonal naive",
+        "best_baseline_mae": 2.93,
+        "beats_best_baseline": false
+      },
+      "summary": {
+        "name": "Consumer Non-Durables",
+        "holdout_points": 4,
+        "holdout_inside_interval": 0,
+        "last_actual_date": "2026-10-01",
+        "last_actual_value": 97.9,
+        "latest_label": "Oct 2026",
+        "latest_yoy_pct": -0.31,
+        "forecast_end_date": "2027-02-01",
+        "forecast_end_label": "Feb 2027",
+        "forecast_end_value": 104.51,
+        "forecast_change_pct": 6.75,
+        "forecast_yoy_pct": -0.47,
+        "mom_volatility_pct": 3.33,
+        "avg_interval_width_pct": 4.41,
+        "beats_best_baseline": false,
+        "best_baseline": "seasonal naive",
+        "holdout_mape": 5.86
+      }
+    }
+  ],
+  "insights": [
+    {
+      "type": "strongest_growth",
+      "sector": "Infrastructure and Construction Goods",
+      "text": "Infrastructure and Construction Goods has the strongest forecast growth: the model's central forecast for Feb 2027 is +6.2% versus the same month a year earlier.",
+      "evidence": {
+        "forecast_yoy_pct": 6.22
+      }
+    },
+    {
+      "type": "declining",
+      "sector": "Capital Goods",
+      "text": "4 series are forecast to be below their level of a year earlier by Feb 2027: Capital Goods (-2.5%), Primary Goods (-2.3%), Electricity and Gas Supply (-1.8%), Manufacturing (-1.4%).",
+      "evidence": {
+        "Capital Goods": -2.48,
+        "Primary Goods": -2.33,
+        "Electricity and Gas Supply": -1.83,
+        "Manufacturing": -1.39
+      }
+    },
+    {
+      "type": "breadth",
+      "sector": null,
+      "text": "4 of 10 series have a positive year-on-year central forecast for Feb 2027.",
+      "evidence": {
+        "growing": 4,
+        "total": 10
+      }
+    },
+    {
+      "type": "volatility",
+      "sector": "Intermediate Goods",
+      "text": "Intermediate Goods has been the most volatile series: its month-on-month growth has a standard deviation of 4.5 percentage points, against 2.3 for Water Supply, Sewerage and Waste Management, the steadiest.",
+      "evidence": {
+        "most": 4.51,
+        "least": 2.3
+      }
+    },
+    {
+      "type": "uncertainty",
+      "sector": "Electricity and Gas Supply",
+      "text": "Electricity and Gas Supply carries the most forecast uncertainty: its 80% prediction interval is on average 7.1% of the forecast value wide.",
+      "evidence": {
+        "avg_interval_width_pct": 7.1
+      }
+    },
+    {
+      "type": "latest_actual",
+      "sector": "Infrastructure and Construction Goods",
+      "text": "In the latest published month (Oct 2026), Infrastructure and Construction Goods grew fastest year-on-year (+11.7%) and Capital Goods was weakest (-3.4%).",
+      "evidence": {
+        "Infrastructure and Construction Goods": 11.67,
+        "Capital Goods": -3.38
+      }
+    },
+    {
+      "type": "calibration",
+      "sector": null,
+      "text": "In the hold-out test, 21 of 40 actual values (52%) fell inside the 80% prediction intervals, below the 80% expected: the shaded bands understate the real uncertainty.",
+      "evidence": {
+        "inside": 21,
+        "total": 40
+      }
+    },
+    {
+      "type": "reliability",
+      "sector": null,
+      "text": "Treat forecasts for 3 series with extra caution: in back-tests Prophet was less accurate than a simple baseline for Electricity and Gas Supply (beaten by naive), Consumer Durables (beaten by seasonal naive), Consumer Non-Durables (beaten by seasonal naive).",
+      "evidence": {
+        "Electricity and Gas Supply": "naive",
+        "Consumer Durables": "seasonal naive",
+        "Consumer Non-Durables": "seasonal naive"
+      }
+    }
+  ]
+}

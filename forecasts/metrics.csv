@@ -1,0 +1,11 @@
+sector,holdout_mae,holdout_rmse,holdout_mape,holdout_coverage,holdout_naive_mae,holdout_snaive_mae,cv_mae,cv_rmse,cv_mape,cv_coverage,cv_naive_mae,cv_snaive_mae,cv_folds,test_start,test_end,best_baseline,best_baseline_mae,beats_best_baseline
+Mining and Quarrying,0.924,0.958,0.874,100.0,3.6,3.6,1.884,1.976,1.667,41.667,4.908,3.083,3,2026-07-01,2026-10-01,seasonal naive,3.083,True
+Manufacturing,1.346,1.606,1.46,75.0,2.775,1.075,1.293,1.514,1.372,75.0,2.392,1.308,3,2026-07-01,2026-10-01,seasonal naive,1.308,True
+Electricity and Gas Supply,5.398,6.044,5.53,25.0,2.325,3.5,3.823,4.367,4.015,41.667,3.392,4.275,3,2026-07-01,2026-10-01,naive,3.392,False
+"Water Supply, Sewerage and Waste Management",1.331,1.604,1.248,50.0,3.9,3.875,1.341,1.719,1.232,50.0,3.517,3.342,3,2026-07-01,2026-10-01,seasonal naive,3.342,True
+Primary Goods,0.974,1.104,1.122,50.0,4.775,0.7,1.107,1.25,1.178,41.667,6.3,1.133,3,2026-07-01,2026-10-01,seasonal naive,1.133,True
+Capital Goods,2.005,2.526,1.979,50.0,3.125,1.8,2.229,2.794,2.079,41.667,5.392,2.5,3,2026-07-01,2026-10-01,seasonal naive,2.5,True
+Intermediate Goods,3.247,3.817,2.787,50.0,11.825,4.35,2.691,3.442,2.185,66.667,8.125,5.2,3,2026-07-01,2026-10-01,seasonal naive,5.2,True
+Infrastructure and Construction Goods,2.568,3.133,2.235,50.0,5.725,6.375,2.929,3.28,2.494,41.667,6.475,4.9,3,2026-07-01,2026-10-01,seasonal naive,4.9,True
+Consumer Durables,1.785,2.062,1.848,75.0,5.0,1.575,2.652,2.953,2.605,50.0,5.433,1.775,3,2026-07-01,2026-10-01,seasonal naive,1.775,False
+Consumer Non-Durables,5.96,6.112,5.864,0.0,2.15,1.35,4.113,4.37,4.016,8.333,3.492,2.933,3,2026-07-01,2026-10-01,seasonal naive,2.933,False
